@@ -525,7 +525,7 @@
       </article>
       <article class="character" id="nonki-guard">
         <div class="character-media" style="display:none"><img loading="eager" decoding="async" src="world-characters/nonki/nonki-lion-guard-approved.png" width="995" height="1535" alt="Young Nonki in Lion Kingdom armor, carrying his kanabo, throwing knives and chain" onload="this.parentElement.style.display='flex'" onerror="this.parentElement.style.display='none'"></div>
-        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Former Warrior</div><h3>Nonki — Warrior Era</h3><p>Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.</p></div>
+        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Former Warrior</div><h3>Nonki — Warrior Era</h3><p>Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.</p><button type="button" class="profile-trigger" id="nonki-guard-gallery-trigger" data-character="nonkiGuard" style="display:none" aria-label="Explore Nonki's four combat poses">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
     </div>
   </div>
@@ -1100,6 +1100,7 @@
     }
   ]
 },
+    nonkiGuard: {"title":"Nonki — Warrior Era","role":"Lion Kingdom Guard · Former Warrior","quote":"","description":"Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.","traits":"Kanabo · Throwing Knives · Weighted Chain","image":"world-characters/nonki/nonki-guard-portrait.webp","alt":"Young Nonki in Lion Kingdom armor without his helmet","variants":[{"label":"Official Portrait · Without Helmet","image":"world-characters/nonki/nonki-guard-portrait.webp","alt":"Official Portrait · Without Helmet — Nonki"},{"label":"Attack 1 · Royal Sweeping Strike","image":"world-characters/nonki/nonki-guard-attack-01.webp","alt":"Attack 1 · Royal Sweeping Strike — Nonki"},{"label":"Attack 2 · Crushing Strike","image":"world-characters/nonki/nonki-guard-attack-02.webp","alt":"Attack 2 · Crushing Strike — Nonki"},{"label":"Attack 3 · Kunai Throw","image":"world-characters/nonki/nonki-guard-attack-03.webp","alt":"Attack 3 · Kunai Throw — Nonki"},{"label":"Attack 4 · Chain Strike","image":"world-characters/nonki/nonki-guard-attack-04.webp","alt":"Attack 4 · Chain Strike — Nonki"}]},
     nonki: {
       title: "Nonki (呑気)",
       role: "Former Warrior · Sakura Village · SAKI's Father",
@@ -2045,4 +2046,4 @@
   else if(getConsent() !== "declined") showConsent();
 })();
 </script>
-</body></html>
+<script>(function(){var card=document.getElementById('nonki-guard'),button=document.getElementById('nonki-guard-gallery-trigger');if(!card||!button)return;var paths=["world-characters/nonki/nonki-guard-portrait.webp","world-characters/nonki/nonki-guard-attack-01.webp","world-characters/nonki/nonki-guard-attack-02.webp","world-characters/nonki/nonki-guard-attack-03.webp","world-characters/nonki/nonki-guard-attack-04.webp"];Promise.all(paths.map(function(path){return new Promise(function(resolve){var img=new Image();img.onload=function(){resolve(true)};img.onerror=function(){resolve(false)};img.src=path;});})).then(function(results){if(results.every(Boolean)){var img=card.querySelector('.character-media img');img.src=paths[0];img.width=1010;img.height=1558;img.alt='Young Nonki in Lion Kingdom armor without a helmet';button.style.removeProperty('display');}});})();</script></body></html>
