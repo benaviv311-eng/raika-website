@@ -424,6 +424,16 @@
 #kongendo-slides .character-body p{max-width:61ch;margin-inline:auto;line-height:1.7}
 #kongendo-slides .profile-trigger{width:100%;align-self:stretch;margin-top:14px}
 @media(max-width:620px){#kongendo-slides .character-media{height:380px;padding:11px}}
+/* Lion Kingdom Guard — shared carousel display, preserving approved portraits. */
+#lion-guard-slides > .character{width:100%;max-width:100%;min-width:0}
+#lion-guard-slides .character-media{box-sizing:border-box;display:grid;place-items:center;height:470px;min-height:0;width:100%;padding:16px;overflow:hidden;border:1px solid rgba(216,173,101,.26);border-radius:14px;background:transparent;isolation:isolate}
+#lion-guard-slides .character-media > img{display:block;position:relative;box-sizing:border-box;width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;padding:0;margin:0;object-fit:contain;object-position:center center;transform:none;clip-path:none;-webkit-mask-image:none;mask-image:none;mix-blend-mode:normal;filter:drop-shadow(0 15px 26px rgba(0,0,0,.38)) drop-shadow(0 0 22px rgba(124,162,203,.16))}
+#lion-guard-slides .character-body{width:100%;min-width:0;box-sizing:border-box;padding:20px 18px 16px;text-align:center;align-items:center}
+#lion-guard-slides .character-body h3{margin:0;font-size:21px;line-height:1.3}
+#lion-guard-slides .character-body .character-role{line-height:1.5}
+#lion-guard-slides .character-body p{max-width:61ch;margin-inline:auto;line-height:1.7}
+#lion-guard-slides .profile-trigger{width:100%;align-self:stretch;margin-top:14px}
+@media(max-width:620px){#lion-guard-slides .character-media{height:380px;padding:11px}}
 </style>
 </head><body><header><div class="wrap nav"><a class="brand" href="#top">RAI<span>K</span>A</a><nav><a href="#story">The Story</a><a href="#characters">Characters</a><a href="#house-konga">House Kōnga</a><a href="#lion-kingdom-guard">Lion Kingdom Guard</a><a href="#village-citizens">Village Citizens</a><a href="#dojo-kazan">Dojo Kazan</a><a href="#kongendo-masters">Kongendō Masters</a><a href="#rhino-tribe">Rhino Tribe</a><a href="locations.html">Locations</a><a href="symbols.html">Symbols</a><a href="armory.html">The Armory</a><a href="pencil-sketches.html">Pencil Art</a><a href="#comic">Read</a><a href="readers-club.html">Readers Club</a><a href="#support">Support</a><a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener">Instagram ↗</a></nav></div></header><main><section class="hero" id="top"><img class="hero-art" src="raika-hero-blue-2026.svg" alt="Raika, white rabbit samurai in blue training robes with golden lightning emblem"><div class="wrap"><div class="hero-inner"><div class="eyebrow">An original samurai fantasy</div><h1>RAIKA<small>The Legacy of Reishin</small></h1><p>Strength to fight. Wisdom to protect. Enter a world of ancient traditions, impossible choices, and a young warrior finding her path.</p><div class="buttons"><a class="btn primary" href="#comic">Read the free comic</a><a class="btn" href="https://ko-fi.com/s/f037b4cede" target="_blank" rel="noopener noreferrer">Buy the Prologue – $4.99 ↗</a><a class="btn" href="#support">Support the journey</a></div></div></div></section><section class="section" id="story"><div class="wrap"><div class="eyebrow">The world of Raika</div><h2>A legend begins with a choice.</h2><p>Beyond the mountain paths, clans and warriors carry stories of honor, loyalty, and sacrifice. Raika's journey is only beginning.</p><div class="cards"><div class="card"><strong>01</strong><h3>The Warrior</h3><p>Meet Raika: a young rabbit samurai learning that courage is more than strength.</p></div><div class="card"><strong>02</strong><h3>The Legacy</h3><p>Training, family, and ancient teachings shape the path ahead.</p></div><div class="card"><strong>03</strong><h3>The Journey</h3><p>Discover an original fantasy universe through illustrated comic storytelling.</p></div></div><div class="buttons"><a class="btn" href="locations.html">Explore canon locations</a></div></div></section><section class="section" id="characters"><div class="wrap"><div class="eyebrow">The family behind the legend</div><h2>HOUSE OF RAI</h2><p>Family · Strength · Wisdom · Legacy</p><div class="family-carousel" id="family-carousel" role="region" aria-roledescription="carousel" aria-label="Rai's family">
 <div class="family-carousel-shell">
@@ -514,7 +524,10 @@
   <div class="wrap">
     <div class="eyebrow">Warriors of the Lion Kingdom</div>
     <h2 id="lion-kingdom-guard-heading">LION KINGDOM GUARD</h2>
-    <div class="character-gallery" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
+    <div class="family-carousel world-carousel" id="lion-guard-carousel" role="region" aria-roledescription="carousel" aria-label="Lion Kingdom Guard roster">
+      <div class="family-carousel-shell">
+        <button class="family-arrow family-arrow-prev" type="button" id="lion-guard-prev" aria-label="Previous Lion Kingdom Guard member" title="Previous character">‹</button>
+        <div class="character-gallery family-slides" id="lion-guard-slides">
       <article class="character" id="jugo-royal-guard">
         <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/rhino-tribe/jugo-royal-guard.png" width="1122" height="1402" alt="Jūgō Tsuyosa in crimson, black and gold Lion Kingdom armor, without helmet, holding his spear"></div>
         <div class="character-body"><div class="character-role">King's Guard · Lion Kingdom</div><h3>Jūgō Tsuyosa (柔剛 強さ)</h3><p>A three-meter-tall warrior of the Rhino Tribe and son of its king, Jūgō wears the black, crimson and gold armor of the Lion Kingdom's King's Guard.</p><button type="button" class="profile-trigger" data-character="jugoRoyalGuard" aria-label="Explore Jūgō's King's Guard portrait">Explore character <span aria-hidden="true">↗</span></button></div>
@@ -531,6 +544,10 @@
         <div class="character-media" style="display:none"><img loading="eager" decoding="async" src="world-characters/nonki/nonki-lion-guard-approved.png" width="995" height="1535" alt="Young Nonki in Lion Kingdom armor, carrying his kanabo, throwing knives and chain" onload="this.parentElement.style.display='flex'" onerror="this.parentElement.style.display='none'"></div>
         <div class="character-body"><div class="character-role">Lion Kingdom Guard · Former Warrior</div><h3>Nonki — Warrior Era</h3><p>Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.</p><button type="button" class="profile-trigger" id="nonki-guard-gallery-trigger" data-character="nonkiGuard" style="display:none" aria-label="Explore Nonki's four combat poses">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
+        </div>
+        <button class="family-arrow family-arrow-next" type="button" id="lion-guard-next" aria-label="Next Lion Kingdom Guard member" title="Next character">›</button>
+      </div>
+      <span class="family-visually-hidden" id="lion-guard-announcement" aria-live="polite" aria-atomic="true"></span>
     </div>
   </div>
 </section>
@@ -1827,6 +1844,46 @@
     if(!linked())start();
     window.addEventListener("hashchange",function(){if(!linked())start();});
   }
+
+  // Independent Lion Kingdom Guard carousel, matching the established gallery.
+  const lionGuardCarousel = document.getElementById("lion-guard-carousel");
+  if(lionGuardCarousel){
+    const cards=Array.from(document.querySelectorAll("#lion-guard-slides > .character"));
+    const announcement=document.getElementById("lion-guard-announcement");
+    let index=0,timer=null,touchX=null;
+    function show(next,announce){
+      if(!cards.length)return;
+      index=(next+cards.length)%cards.length;
+      cards.forEach(function(card,i){card.hidden=i!==index;});
+      if(announce)announcement.textContent=cards[index].querySelector("h3").textContent+", "+(index+1)+" of "+cards.length;
+    }
+    function stop(){if(timer!==null){clearInterval(timer);timer=null;}}
+    function start(){
+      stop();
+      if(document.hidden||dialog.open||prefersLessMotion.matches||lionGuardCarousel.contains(document.activeElement)||lionGuardCarousel.matches(":hover"))return;
+      timer=setInterval(function(){if(document.hidden||dialog.open){stop();return;}show(index+1,false);},6000);
+    }
+    function navigate(delta){show(index+delta,true);start();}
+    document.getElementById("lion-guard-prev").addEventListener("click",function(){navigate(-1);});
+    document.getElementById("lion-guard-next").addEventListener("click",function(){navigate(1);});
+    lionGuardCarousel.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();navigate(e.key==="ArrowLeft"?-1:1);}});
+    lionGuardCarousel.addEventListener("touchstart",function(e){if(e.touches.length===1)touchX=e.touches[0].clientX;},{passive:true});
+    lionGuardCarousel.addEventListener("touchend",function(e){if(touchX!==null&&e.changedTouches.length){const delta=e.changedTouches[0].clientX-touchX;if(Math.abs(delta)>45)navigate(delta<0?1:-1);}touchX=null;},{passive:true});
+    lionGuardCarousel.addEventListener("touchcancel",function(){touchX=null;},{passive:true});
+    lionGuardCarousel.addEventListener("mouseenter",stop);
+    lionGuardCarousel.addEventListener("mouseleave",start);
+    lionGuardCarousel.addEventListener("focusin",stop);
+    lionGuardCarousel.addEventListener("focusout",function(e){if(!lionGuardCarousel.contains(e.relatedTarget)){setTimeout(start,0);}});
+    lionGuardCarousel.querySelectorAll(".profile-trigger").forEach(function(button){button.addEventListener("click",stop);});
+    document.addEventListener("visibilitychange",start);
+    dialog.addEventListener("close",start);
+    if(prefersLessMotion.addEventListener)prefersLessMotion.addEventListener("change",start);
+    function linked(){const i=cards.findIndex(function(card){return "#"+card.id===window.location.hash;});if(i>=0){stop();show(i,false);document.getElementById("lion-kingdom-guard").scrollIntoView({block:"start"});return true;}return false;}
+    show(0,false);
+    if(!linked())start();
+    window.addEventListener("hashchange",function(){if(!linked())start();});
+  }
+
 
   // Other characters carousel; family and guard controllers remain untouched.
   const worldCarousel = document.getElementById("world-carousel");
