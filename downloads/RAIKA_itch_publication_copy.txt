@@ -1,0 +1,62 @@
+RAIKA — THE LEGACY OF REISHIN
+ITCH.IO PUBLICATION KIT | FREE PREVIEW
+Last prepared: 2026-12-02
+
+PROJECT TITLE:
+RAIKA — The Legacy of Reishin | Free Comic Preview
+
+SHORT DESCRIPTION:
+A young rabbit samurai. An ancient legacy. A lesson in what is worth protecting.
+Explore six illustrated preview pages from an original samurai fantasy comic.
+
+PAGE DESCRIPTION (ENGLISH):
+Every warrior learns how to fight. But learning what is worth protecting is a different kind of battle.
+
+Enter the world of RAIKA — The Legacy of Reishin, an original samurai fantasy shaped by ancient teachings, rival clans, family bonds, and difficult choices.
+
+Meet Raika, a young rabbit warrior whose journey is just beginning. Discover the world, its characters, and the lessons that will shape her path.
+
+“To fight you need strength; to protect you need wisdom.”
+
+THIS FREE DOWNLOAD INCLUDES:
+• 6 illustrated preview images (1 opening/cover page + 5 story pages).
+• WebP pages in the intended reading order.
+• No complete first chapter or full Prologue.
+
+READ THE FREE ONLINE PREVIEW:
+https://benaviv311-eng.github.io/raika-website/#comic
+
+GET THE 10-PAGE DIGITAL PROLOGUE:
+https://ko-fi.com/s/f037b4cede
+Minimum price at time of preparation: US $4.99.
+
+DISCOVER THE READERS CLUB:
+https://benaviv311-eng.github.io/raika-website/readers-club.html
+
+CREATIVE DISCLOSURE:
+RAIKA includes visual artwork created with generative AI tools under the creator’s artistic direction and editorial review. The characters, continuity, narrative and finished page selections are curated by the creator. This page accurately discloses AI involvement and must be marked in itch.io’s Generative AI Disclosure field as applicable.
+
+PUBLISHING FIELDS:
+Classification / kind of project: Comics (downloadable)
+Pricing: Free ($0 / No payments)
+Suggested tags: comic, fantasy, samurai, graphic-novel, action, adventure, story, illustrated
+Language: English
+Visibility: Draft/Restricted during review; Public only after verifying the listing and downloads
+File to upload: RAIKA_The_Legacy_of_Reishin_Free_Preview_6_Pages.zip
+Cover image: RAIKA_itch_cover_630x500.jpg (630 x 500 pixels)
+AI disclosure field: accurately declare generative AI use in graphics
+
+UPLOAD QUALITY CHECK:
+[ ] Use the ZIP file from the GitHub downloads folder, not the paid Prologue PDF.
+[ ] Confirm ZIP opens and six pages appear in the correct order.
+[ ] Confirm the page correctly states FREE PREVIEW and SIX pages.
+[ ] Confirm the approved cover shows canonical Raika (no human ears).
+[ ] Keep the paid Ko-fi Prologue separate.
+[ ] Set itch.io AI disclosure truthfully.
+[ ] Check project view and file download prior to switching Visibility to Public.
+[ ] After publishing, copy the itch.io URL into the official website and Metricool campaign plan.
+
+GITHUB PACKAGE:
+https://github.com/benaviv311-eng/raika-website/tree/main/downloads
+
+Note: This file prepares an itch.io listing. It does not publish an itch.io page automatically.
