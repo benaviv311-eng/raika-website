@@ -1,0 +1,32 @@
+name: Render Heart of Sakura Reel
+on:
+  push:
+    paths:
+      - 'scripts/raika_heart_of_sakura.py'
+      - '.github/workflows/heart-of-sakura.yml'
+      - 'assets/marketing/reel-heart-sakura-2026-12-07/original_sakura_score.mp3'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - name: Checkout original artwork
+        uses: actions/checkout@v4
+      - name: Install FFmpeg and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --user numpy pillow
+      - name: Render original-canon vertical video
+        run: python scripts/raika_heart_of_sakura.py
+      - name: Commit finished reel and review frames
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/marketing/reel-heart-sakura-2026-12-07/heart_of_sakura_reel_20s.mp4 assets/marketing/reel-heart-sakura-2026-12-07/heart_of_sakura_preview.jpg
+          git commit -m 'Render Heart of Sakura 20s reel' || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
