@@ -778,3 +778,26 @@
   object-position:center center;
   max-height:100%;
 }
+
+/* Mortiel Latusha — wide artwork presentation */
+#world-characters .world-carousel:has(#mortiel-latusha:not([hidden])){width:min(920px,100%)}
+#world-characters #world-slides #mortiel-latusha .character-media{height:clamp(380px,55vw,540px);padding:6px}
+#character-profile.gallery-standard[data-character="mortielLatusha"]{width:min(1560px,calc(100vw - 18px));max-height:96dvh}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-layout{grid-template-columns:minmax(0,1fr) minmax(270px,23%)}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:12px 10px 20px}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-art{height:clamp(380px,72dvh,800px);min-height:0}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art #profile-image{width:98%!important;height:92%!important;max-width:98%!important;max-height:92%!important;object-fit:contain!important}
+#character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-layout{grid-template-columns:minmax(0,1fr)}
+#character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(91dvh,1050px)}
+#character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art #profile-image{padding:40px 8px 34px;object-fit:contain}
+@media(max-width:880px){
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-layout{grid-template-columns:minmax(0,1fr)}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-art{height:clamp(300px,66vw,580px)}
+}
+@media(max-width:620px){
+#world-characters #world-slides #mortiel-latusha .character-media{height:clamp(235px,62vw,380px);padding:3px}
+#character-profile.gallery-standard[data-character="mortielLatusha"]{width:calc(100vw - 8px)}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:5px}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-art{height:clamp(260px,68vw,420px)}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art #profile-image{width:99%!important;max-width:99%!important;height:88%!important;max-height:88%!important}
+}
