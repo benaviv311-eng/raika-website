@@ -759,3 +759,22 @@
 .profile-gallery-option:has(img[src*="shi-sosakusha-village-melody-transparent.png"]){
   background:var(--raika-bard-studio);
 }
+
+
+/* Ritsu Kanade — canonical transparent full-body portrait.
+   The studio backdrop belongs to the web page, not the character PNG.
+   Keep her full figure visible and preserve other characters' styling. */
+#citizens-slides #ritsu-kanade .character-media,
+#character-profile.gallery-standard[data-character="ritsu-kanade"] .profile-art {
+  background:radial-gradient(ellipse 65% 75% at 50% 43%,#746050 0%,#504b3a 22%,#303e30 49%,#1d2d24 72%,#121d17 100%);
+}
+#citizens-slides #ritsu-kanade .character-media img {
+  object-fit:contain;
+  object-position:center center;
+  filter:drop-shadow(0 12px 18px rgba(0,0,0,.3)) drop-shadow(0 0 13px rgba(230,184,125,.13));
+}
+#character-profile.gallery-standard[data-character="ritsu-kanade"] .profile-art #profile-image {
+  object-fit:contain;
+  object-position:center center;
+  max-height:100%;
+}
