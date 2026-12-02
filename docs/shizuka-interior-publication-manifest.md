@@ -1,6 +1,20 @@
 # Shizuka's House — interior publication manifest
 Updated 2026-11-18. Public website: `locations.html#shizuka-house`.
 
+## CURRENT PUBLICATION — 2026-12-02 (supersedes the older missing-source block)
+
+The 2026-11-18 missing-original-file audit above is retained as historical documentation of a *different earlier image set*. After re-creation and extensive creator review, a **new exact four-image interior set** was approved for the site. The 2026-12-02 instruction to proceed with publication applies to these exact new PNG sources, not to the old missing originals. Two exterior views remain unchanged.
+
+| ID | Newly approved source (exact current byte-identical PNG) | Site asset | Git blob SHA |
+|---|---|---|---|
+| INT-01 | `a_cinematic_highly_detailed_pixar_style_3d_render.png` | `assets/locations/shizuka-house-interior-01.png` | `e18ef4e3f1432baa3a4d41712d80b219eb37ff03` |
+| INT-02 | `RAIKA_Shizuka_INT02_corrected.png` | `assets/locations/shizuka-house-interior-02.png` | `719b06eb4eb4a1a5c039f095484bfd544fa7e069` |
+| INT-03 | `מקדש_הזיכרון_של_קמינארי.png` | `assets/locations/shizuka-house-interior-03.png` | `4a13d084a9b8021f8b472caf0a177449d9322319` |
+| INT-04 | `RAIKA_Shizuka_INT04_Kaminari_source_composite.png` | `assets/locations/shizuka-house-interior-04.png` | `60af17fc535cea2156ef237a83c0d52580e7882a` |
+
+Source originals archived in Google Drive before GitHub publication. All four repository blobs were independently verified to match local source files using Git's blob hash. **No changes to either exterior image**. This publication confirms the creator-selected visuals; it does not prove pixel identity of the overall reconstructed scene with the older comic artwork. INT-04 contains the creator-approved composited source of Kaminari's portrait.
+
+
 ## Canonical authorizations
 The creator approved INT-02 individually on 2026-11-16 and approved INT-01, INT-03, INT-04 conditionally upon positive source continuity QA on 2026-11-16; those conditions were recorded as satisfied. Creator said "הכל מאושר" on 2026-11-18 for the currently discussed artworks and the latest exterior closeup. Approval MUST remain associated with its exact original image; NEVER substitute another AI variant.
 

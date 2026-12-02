@@ -307,3 +307,14 @@ CREATOR USER WORDING: `תבדוק המשכיות ואם יש , הן מאושרו
 - No characters added. Distinct House location is named Shizuka's House, not Rai's Aunt's House (kinship unresolved).
 - The interior images are separate source assets and were NOT included in this four-asset commit; prior status/approval of each internal image must be handled independently according to its explicit source. Do not claim they have all been uploaded.
 - Public navigation: Great Sakura -> Sakura Path -> Shizuka's House -> further locations.
+
+## Shizuka's House — completed six-view gallery publication (2026-12-02)
+- **Exterior views (unchanged):** `shizuka-house-approach.webp`, `shizuka-house-shoji-entrance.webp`.
+- **New approved interior sources, published byte-identically:**
+  - INT-01: `assets/locations/shizuka-house-interior-01.png` — original `a_cinematic_highly_detailed_pixar_style_3d_render.png`.
+  - INT-02: `assets/locations/shizuka-house-interior-02.png` — final corrected original `RAIKA_Shizuka_INT02_corrected.png`.
+  - INT-03: `assets/locations/shizuka-house-interior-03.png` — approved original `מקדש_הזיכרון_של_קמינארי.png`.
+  - INT-04: `assets/locations/shizuka-house-interior-04.png` — approved final composite `RAIKA_Shizuka_INT04_Kaminari_source_composite.png`, retaining approved Kaminari portrait.
+- User directed completion/upload of these four after approvals; website gallery expanded from two to six thumbnails. Images are exact PNG sources, not regenerated or resized.
+- Earlier November notes about missing historical sources apply to a superseded set; see `docs/shizuka-interior-publication-manifest.md`.
+- Site publication is distinct from creator's post-publication live-site visual verification (not yet recorded).
