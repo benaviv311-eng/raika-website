@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><radialGradient id="g"><stop stop-color="#234c42"/><stop offset=".55" stop-color="#142520"/><stop offset="1" stop-color="#050a09"/></radialGradient><radialGradient id="s"><stop stop-color="#a84835" stop-opacity=".38"/><stop offset="1" stop-color="#a84835" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1920" fill="url(#g)"/>
+<circle cx="540" cy="855" r="450" fill="url(#s)"/>
+<circle cx="540" cy="855" r="302" fill="none" stroke="#b65d44" stroke-width="35" stroke-dasharray="1560 350" stroke-linecap="round" transform="rotate(-65 540 855)" opacity=".82"/>
+<g fill="#d8aa79" opacity=".55"><circle cx="102" cy="410" r="5"/><circle cx="947" cy="600" r="8"/><circle cx="895" cy="1150" r="6"/><circle cx="153" cy="1330" r="9"/><circle cx="694" cy="380" r="4"/></g>
+<text x="540" y="640" text-anchor="middle" font-family="DejaVu Sans,Arial" font-weight="bold" font-size="37" letter-spacing="9" fill="#e6c28f">SAKURA VILLAGE</text>
+<text x="540" y="810" text-anchor="middle" font-family="DejaVu Serif,Georgia" font-weight="bold" font-size="74" fill="#f6efe5">WHAT MAKES A</text>
+<text x="540" y="912" text-anchor="middle" font-family="DejaVu Serif,Georgia" font-weight="bold" font-size="74" fill="#f6efe5">VILLAGE WORTH</text>
+<text x="540" y="1014" text-anchor="middle" font-family="DejaVu Serif,Georgia" font-weight="bold" font-size="74" fill="#f6efe5">PROTECTING?</text>
+<path d="M355 1085 H725" stroke="#daaf71" stroke-width="6" opacity=".9"/>
+<text x="540" y="1590" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="31" letter-spacing="8" fill="#dac39f">THE HEART OF SAKURA</text>
+</svg>
