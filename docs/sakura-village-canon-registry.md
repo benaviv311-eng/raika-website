@@ -326,3 +326,5 @@ CREATOR USER WORDING: `תבדוק המשכיות ואם יש , הן מאושרו
 - Supersedes the previous school emblem draft in entry SV-SCH-001 only for school website depiction; the earlier record is retained as history. The school exterior (SV-SCH-002), rear court (SV-SCH-004), and pavilion (SV-SCH-005) remain **not yet approved for publication**.
 - Website now contains one Sakuranbo School location entry with a one-image approved crest gallery. No school-building or court image was published.
 - Preserve all previously approved location files and image galleries, including Shizuka's House. Creator's post-publication live-site review remains separate from repository verification.
+
+- 2026-12-02: Creator pointed to the **Symbols** page and requested the new approved Sakuranbo School crest appear in its existing `#sakuranbo-school` card. `symbols.html` now serves the SAME approved `assets/locations/sakuranbo-school-crest-approved.webp` in the card and enlargement dialog, replacing the previous external image and superseded school/globe copy. The Sakura Village insignia remains unchanged.
