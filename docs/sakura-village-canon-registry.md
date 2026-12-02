@@ -318,3 +318,11 @@ CREATOR USER WORDING: `תבדוק המשכיות ואם יש , הן מאושרו
 - User directed completion/upload of these four after approvals; website gallery expanded from two to six thumbnails. Images are exact PNG sources, not regenerated or resized.
 - Earlier November notes about missing historical sources apply to a superseded set; see `docs/shizuka-interior-publication-manifest.md`.
 - Site publication is distinct from creator's post-publication live-site visual verification (not yet recorded).
+
+## Sakuranbo School — new creator-approved emblem and site publication (2026-12-02)
+- Creator approved the newly generated **"The Blossom of Tomorrow"** emblem after approving the school-crest design brief, then explicitly ordered: "מצויין תעלה לאתר".
+- Canonical new asset: `assets/locations/sakuranbo-school-crest-approved.webp`, optimized WebP with transparency based on approved exact image `a_highly_detailed_ornate_fantasy_emblem_badge_on.png` (1254 × 1254 pixels). Stored source backup on Google Drive.
+- Unique ornate vertical shield with antique gold, cherry blossoms emerging from a book and Japanese name `さくらんぼ`. This is **Sakuranbo School**, not the Sakura Village civic crest, and not the separate Sakuranbo Arashi sports identity.
+- Supersedes the previous school emblem draft in entry SV-SCH-001 only for school website depiction; the earlier record is retained as history. The school exterior (SV-SCH-002), rear court (SV-SCH-004), and pavilion (SV-SCH-005) remain **not yet approved for publication**.
+- Website now contains one Sakuranbo School location entry with a one-image approved crest gallery. No school-building or court image was published.
+- Preserve all previously approved location files and image galleries, including Shizuka's House. Creator's post-publication live-site review remains separate from repository verification.
