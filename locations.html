@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0c1312">
-  <meta name="description" content="Explore the approved locations of RAIKA — The Legacy of Reishin, with canon scene references and published comic artwork.">
+  <meta name="description" content="Explore the places of RAIKA — The Legacy of Reishin, from Mount Medoshi to Sakura Village.">
   <title>RAIKA | Canon Locations</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,6 +114,23 @@
     .lightbox-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 7px 2px;font-size:13px}
     .lightbox-foot button{border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;padding:7px 14px}
     @media(max-width:740px){.location-viewer{padding:0 10px 12px}.viewer-caption{padding:18px 2px}.viewer-caption h4{font-size:19px}.viewer-thumbs{gap:6px}.viewer-thumb{padding:4px;font-size:10px}.viewer-thumb span:last-child{padding:2px}.viewer-expand{padding:8px 10px;font-size:11px}.viewer-overlay{left:8px;right:8px;bottom:8px}}
+  
+    /* Public location encyclopedia standard: complete art, shared controls and responsive index. */
+    .location-index{margin:0 0 32px;padding:18px 20px;border:1px solid var(--line);border-radius:10px;background:#15231d}
+    .location-index-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:13px}
+    .location-index-links a{display:block;padding:11px 12px;border:1px solid #d8ad6535;border-radius:5px;font-size:13px;line-height:1.4;color:#e4d8bc}
+    .location-index-links a:hover{background:#26392d;color:#f5d49b}
+    .location-index-links a[hidden],.location-feature[hidden],.place-grid[hidden],.viewer-actions[hidden],.viewer-thumbs[hidden],.lightbox-foot button[hidden]{display:none!important}
+    .location-feature,.place{border-radius:12px;scroll-margin-top:18px}
+    .viewer-image{border-radius:8px}
+    .viewer-thumb{border-radius:6px}
+    .viewer-thumb img{object-fit:contain;background:#0b1712;border-radius:3px}
+    .viewer-thumbs{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+    .viewer-actions button,.viewer-expand,.filter{border-radius:5px}
+    .place-media--abstract{height:155px}
+    .place-note .text-link{margin-top:0}
+    @media(max-width:740px){.location-index{padding:15px}.location-index-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.location-index-links a{font-size:12px;padding:10px}.viewer-thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}.viewer-caption{align-items:flex-start}.viewer-actions button{width:38px;height:42px}}
+
   </style>
 <link rel="stylesheet" href="raika-navigation.css?v=1">
 <script src="raika-navigation.js?v=1" defer></script>
@@ -174,26 +191,42 @@
   </div>
 </header>
   <section class="hero" aria-labelledby="page-title"><div class="wrap">
-    <div class="eyebrow">The Legacy of Reishin / Canon World</div>
+    <div class="eyebrow">The Legacy of Reishin / Explore the World</div>
     <h1 id="page-title">Places of <span style="color:var(--gold)">Reishin</span></h1>
-    <p>Discover the settings of the Sakura Village saga. Every location listed here has a documented canon or scene approval. Only explicitly approved location images are displayed here. Locations without separately approved artwork remain image-free.</p>
+    <p>Discover the settings of the Sakura Village saga, from the snowy heights of Mount Medoshi to the quiet homes, training grounds and sacred trees of Sakura Village.</p>
     <div class="hero-actions"><a class="btn primary" href="#locations">Explore locations</a><a class="btn" href="index.html">Back to RAIKA</a></div>
   </div></section>
   <main><div class="wrap" id="locations">
     <div class="section-head"><div>
       <div class="eyebrow">The Sakura Village Saga</div>
-      <h2>Approved story settings</h2>
-      <p>Choose a location and explore its approved viewpoints. Places without approved artwork remain text-only.</p>
+      <h2>Explore the locations</h2>
+      <p>Choose a place to explore its illustrated views, or discover locations through their role in the story.</p>
     </div><div class="filters" role="group" aria-label="Filter locations">
       <button class="filter" type="button" data-filter="all" aria-pressed="true">All locations</button>
-      <button class="filter" type="button" data-filter="approved" aria-pressed="false">Canon-approved</button>
-      <button class="filter" type="button" data-filter="setting" aria-pressed="false">Visual-setting rules</button>
+      <button class="filter" type="button" data-filter="gallery" aria-pressed="false">Illustrated locations</button>
+      <button class="filter" type="button" data-filter="story" aria-pressed="false">Story locations</button>
     </div></div>
 
     
+    <div class="location-index" aria-label="Location index">
+      <div class="eyebrow">Discover a place</div>
+      <div class="location-index-links">
+        <a href="#mount-medoshi" data-index-kind="gallery">Mount Medoshi</a>
+        <a href="#dojo-kaminari" data-index-kind="gallery">Inazuma Dojo</a>
+        <a href="#great-sakura" data-index-kind="gallery">The Great Sakura</a>
+        <a href="#sakura-path" data-index-kind="gallery">Sakura Path</a>
+        <a href="#shizuka-house" data-index-kind="gallery">Shizuka's House</a>
+        <a href="#sakuranbo-school" data-index-kind="gallery">Sakuranbo School</a>
+        <a href="#training-square" data-index-kind="story">Training Square</a>
+        <a href="#outside-sakura-tree" data-index-kind="story">Outside Sakura Village</a>
+        <a href="#rai-family-tea-room" data-index-kind="story">House of Rai</a>
+        <a href="#wicked-lions-mountain" data-index-kind="story">Mountain of the Wicked Lions</a>
+      </div>
+    </div>
+
     <section class="location-feature" id="mount-medoshi" aria-labelledby="mount-medoshi-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>01 / The opening prophecy</span><span class="status">2 approved views</span></div>
+        <div class="place-kicker"><span>01 / The opening prophecy</span><span class="status">2 views</span></div>
         <h3 id="mount-medoshi-title">Mount Medoshi</h3>
         <p>The snow-covered summit where Medoshi appears in the opening sequence. Discover both the mountain itself and the northern wilderness seen from its heights.</p>
       </div>
@@ -211,7 +244,7 @@
     </section>
     <section class="location-feature" id="dojo-kaminari" aria-labelledby="dojo-kaminari-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>02 / The training grounds</span><span class="status">4 approved views</span></div>
+        <div class="place-kicker"><span>02 / The training grounds</span><span class="status">4 views</span></div>
         <h3 id="dojo-kaminari-title">Inazuma Dojo</h3>
         <p>Enter the traditional training grounds of the Reishin legacy. Explore the entrance from both sides, the open-air courtyard and the indoor training hall.</p>
       </div>
@@ -232,7 +265,7 @@
 
     <section class="location-feature" id="great-sakura" aria-labelledby="great-sakura-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>03 / The heart of Sakura Village</span><span class="status">4 creator-approved views · final website review pending</span></div>
+        <div class="place-kicker"><span>03 / The heart of Sakura Village</span><span class="status">4 views</span></div>
         <h3 id="great-sakura-title">The Great Sakura — Village Square</h3>
         <p>The ancient cherry blossom tree is the symbolic heart of Sakura Village. Explore its central plaza from the front, the approaching path, the adjacent market and beneath the sacred rope wrapped around its trunk.</p>
       </div>
@@ -253,9 +286,9 @@
 
     <section class="location-feature" id="sakura-path" aria-labelledby="sakura-path-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>04 / Sakura Village walking route</span><span class="status">2 creator-approved views</span></div>
+        <div class="place-kicker"><span>04 / Sakura Village walking route</span><span class="status">2 views</span></div>
         <h3 id="sakura-path-title">Sakura Path — From Inazuma Dojo</h3>
-        <p>Follow the village's stone-paved route from Inazuma Dojo toward the quiet residential quarter. The stream runs beside the path, and the separate roadside cherry tree marks the place where Shi Sōsakusha appears in the story. Location gallery: no characters.</p>
+        <p>Follow the village's stone-paved route from Inazuma Dojo toward the quiet residential quarter. The stream runs beside the path, and the separate roadside cherry tree marks the place where Shi Sōsakusha appears in the story. </p>
       </div>
       <div class="location-viewer">
         <div class="viewer-image"><img class="viewer-main-image" src="assets/locations/sakura-path-departure.webp" alt="Approved path from Inazuma Dojo past traditional wooden homes and sakura trees, with the stream on the left." width="1672" height="941" decoding="async">
@@ -272,9 +305,9 @@
 
     <section class="location-feature" id="shizuka-house" aria-labelledby="shizuka-house-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>05 / Sakura Village · Candle scene</span><span class="status">6 creator-approved views · 2 exterior + 4 interior</span></div>
+        <div class="place-kicker"><span>05 / Sakura Village · Candle scene</span><span class="status">6 views · 2 exterior + 4 interior</span></div>
         <h3 id="shizuka-house-title">Shizuka's House</h3>
-        <p>A quiet home above the stream, reached by Sakura Path. Explore two approved exterior views and four newly approved interior views: the tea room, its raised entrance looking toward the stone path, Kaminari’s candlelit memorial, and the tea table. All views are character-free; Kaminari appears only in his framed memorial portrait.</p>
+        <p>A quiet home above the stream, reached by Sakura Path. Explore two exterior views and four interior views: the tea room, its raised entrance looking toward the stone path, Kaminari’s candlelit memorial, and the tea table.</p>
       </div>
       <div class="location-viewer">
         <div class="viewer-image"><img class="viewer-main-image" src="assets/locations/shizuka-house-approach.webp" alt="Approved approach to Shizuka's traditional wooden house above the sakura-lined stream with stone steps rising toward the shoji entrance." width="1672" height="941" decoding="async">
@@ -283,8 +316,8 @@
         <div class="viewer-caption"><div><span class="viewer-kicker" aria-live="polite">VIEW 01 / APPROACH</span><h4 class="viewer-view-name" aria-live="polite">The Quiet House</h4><p class="viewer-view-description">The raised home along the village path, beside the stream and cherry blossom gardens.</p></div><div class="viewer-actions"><button type="button" data-previous aria-label="Previous house view">‹</button><button type="button" data-next aria-label="Next house view">›</button></div></div>
         <div class="viewer-thumbs" aria-label="Shizuka's House approved exterior and interior views">
           <button type="button" class="viewer-thumb" data-view="0" data-src="assets/locations/shizuka-house-approach.webp" data-alt="Approved approach to Shizuka's traditional wooden house above the sakura-lined stream with stone steps rising toward the shoji entrance." data-name="The Quiet House" data-label="VIEW 01 / APPROACH" data-description="The raised home along the village path, beside the stream and cherry blossom gardens." aria-current="true"><img src="assets/locations/shizuka-house-approach.webp" alt="" loading="lazy"><span>Approach</span></button>
-          <button type="button" class="viewer-thumb" data-view="1" data-src="assets/locations/shizuka-house-shoji-entrance.webp" data-alt="Creator-approved close-up of Shizuka's shoji sliding doorway, warm candlelit panels, Sakura banner, tiled roof and garden stone steps." data-name="The Candlelit Shoji Entrance" data-label="VIEW 02 / ENTRANCE" data-description="A closer view of the paper sliding doors glowing in the evening; approved as rendered." aria-current="false"><img src="assets/locations/shizuka-house-shoji-entrance.webp" alt="" loading="lazy"><span>Shoji Entrance</span></button>
-          <button type="button" class="viewer-thumb" data-view="2" data-src="assets/locations/shizuka-house-interior-01.png" data-alt="Creator-approved wide view of Shizuka’s tea room, with shoji, a low tea table and two candles by Kaminari’s memorial portrait." data-name="The Tea Room" data-label="VIEW 03 / TEA ROOM" data-description="The quiet traditional tea room, exactly as approved in the new interior series." aria-current="false"><img src="assets/locations/shizuka-house-interior-01.png" alt="" loading="lazy" decoding="async"><span>Tea Room</span></button>
+          <button type="button" class="viewer-thumb" data-view="1" data-src="assets/locations/shizuka-house-shoji-entrance.webp" data-alt="Creator-approved close-up of Shizuka's shoji sliding doorway, warm candlelit panels, Sakura banner, tiled roof and garden stone steps." data-name="The Candlelit Shoji Entrance" data-label="VIEW 02 / ENTRANCE" data-description="A closer view of the paper sliding doors glowing in the evening." aria-current="false"><img src="assets/locations/shizuka-house-shoji-entrance.webp" alt="" loading="lazy"><span>Shoji Entrance</span></button>
+          <button type="button" class="viewer-thumb" data-view="2" data-src="assets/locations/shizuka-house-interior-01.png" data-alt="Creator-approved wide view of Shizuka’s tea room, with shoji, a low tea table and two candles by Kaminari’s memorial portrait." data-name="The Tea Room" data-label="VIEW 03 / TEA ROOM" data-description="The quiet traditional tea room." aria-current="false"><img src="assets/locations/shizuka-house-interior-01.png" alt="" loading="lazy" decoding="async"><span>Tea Room</span></button>
           <button type="button" class="viewer-thumb" data-view="3" data-src="assets/locations/shizuka-house-interior-02.png" data-alt="Creator-approved interior-to-exterior view of Shizuka’s entrance, with stone steps descending to the paved path, wooden railing and stream." data-name="From the Raised Entrance" data-label="VIEW 04 / THRESHOLD" data-description="From the raised house, stone steps descend to the village path and stream." aria-current="false"><img src="assets/locations/shizuka-house-interior-02.png" alt="" loading="lazy" decoding="async"><span>Entrance View</span></button>
           <button type="button" class="viewer-thumb" data-view="4" data-src="assets/locations/shizuka-house-interior-03.png" data-alt="The approved framed portrait of Kaminari above a tiered wooden shelf with two candle flames." data-name="Kaminari’s Memorial" data-label="VIEW 05 / MEMORIAL" data-description="Kaminari’s canonical portrait, honored by two candles on the wooden memorial shelf." aria-current="false"><img src="assets/locations/shizuka-house-interior-03.png" alt="" loading="lazy" decoding="async"><span>Memorial</span></button>
           <button type="button" class="viewer-thumb" data-view="5" data-src="assets/locations/shizuka-house-interior-04.png" data-alt="Approved close view of Shizuka’s wooden tea table, floral teapot and two cups, with the original Kaminari memorial portrait in the room." data-name="The Tea Table" data-label="VIEW 06 / TEA" data-description="Tea for two, with Kaminari’s original approved portrait preserved in the background." aria-current="false"><img src="assets/locations/shizuka-house-interior-04.png" alt="" loading="lazy" decoding="async"><span>Tea Table</span></button>
@@ -296,63 +329,63 @@
 
     <section class="location-feature" id="sakuranbo-school" aria-labelledby="sakuranbo-school-title" data-location-gallery>
       <div class="location-feature__intro">
-        <div class="place-kicker"><span>06 / Sakura Village · Education</span><span class="status">1 creator-approved school emblem · exterior views pending</span></div>
+        <div class="place-kicker"><span>06 / Sakura Village · Education</span><span class="status">School emblem</span></div>
         <h3 id="sakuranbo-school-title">Sakuranbo School</h3>
-        <p>Raika's school in Sakura Village, and home of the Sakuranbo Arashi volleyball team. The approved school emblem shows a young cherry blossom growing from an open book, with the Japanese name さくらんぼ. The school grounds and volleyball court are behind the school; exterior architecture and court images await separate approval.</p>
+        <p>Raika's school in Sakura Village, and home of the Sakuranbo Arashi volleyball team. The school emblem shows a young cherry blossom growing from an open book, with the Japanese name さくらんぼ. The school grounds and volleyball court are behind the school.</p>
       </div>
       <div class="location-viewer">
         <div class="viewer-image"><img class="viewer-main-image" src="assets/locations/sakuranbo-school-crest-approved.webp" alt="Creator-approved Sakuranbo School emblem: an ornate gold shield with a cherry blossom sprig growing from an open book and the Japanese text さくらんぼ." width="1254" height="1254" decoding="async">
           <div class="viewer-overlay"><span class="viewer-counter" aria-live="polite">01 / 01</span><button class="viewer-expand" type="button" aria-label="View Sakuranbo School emblem in full screen" data-expand>⤢ Full screen</button></div>
         </div>
-        <div class="viewer-caption"><div><span class="viewer-kicker" aria-live="polite">SCHOOL CREST / APPROVED</span><h4 class="viewer-view-name" aria-live="polite">The Blossom of Tomorrow</h4><p class="viewer-view-description">Sakuranbo's approved school emblem. Building exteriors and the volleyball courtyard are still awaiting individual approval.</p></div><div class="viewer-actions"><button type="button" data-previous aria-label="Previous approved school view">‹</button><button type="button" data-next aria-label="Next approved school view">›</button></div></div>
+        <div class="viewer-caption"><div><span class="viewer-kicker" aria-live="polite">SCHOOL CREST</span><h4 class="viewer-view-name" aria-live="polite">The Blossom of Tomorrow</h4><p class="viewer-view-description">Sakuranbo's school emblem, featuring a cherry blossom growing from an open book.</p></div><div class="viewer-actions"><button type="button" data-previous aria-label="Previous approved school view">‹</button><button type="button" data-next aria-label="Next approved school view">›</button></div></div>
         <div class="viewer-thumbs" aria-label="Sakuranbo School approved emblem">
-          <button type="button" class="viewer-thumb" data-view="0" data-src="assets/locations/sakuranbo-school-crest-approved.webp" data-alt="Creator-approved Sakuranbo School crest with sakura, open book and Japanese name." data-name="The Blossom of Tomorrow" data-label="SCHOOL CREST / APPROVED" data-description="The approved Sakuranbo School emblem; the school architecture and rear volleyball court are not yet approved as individual images." aria-current="true"><img src="assets/locations/sakuranbo-school-crest-approved.webp" alt="" loading="lazy" decoding="async"><span>School Crest</span></button>
+          <button type="button" class="viewer-thumb" data-view="0" data-src="assets/locations/sakuranbo-school-crest-approved.webp" data-alt="Creator-approved Sakuranbo School crest with sakura, open book and Japanese name." data-name="The Blossom of Tomorrow" data-label="SCHOOL CREST" data-description="The Sakuranbo School emblem, featuring a cherry blossom growing from an open book." aria-current="true"><img src="assets/locations/sakuranbo-school-crest-approved.webp" alt="" loading="lazy" decoding="async"><span>School Crest</span></button>
         </div>
       </div>
       <a class="location-next" href="#more-locations">Explore other locations →</a>
     </section>
 
     <div class="place-grid" id="more-locations">
-      <article class="place" data-kind="approved">
+      <article class="place" id="training-square" data-kind="story">
         <figure class="place-media place-media--abstract" aria-label="Decorative title graphic; not canonical environment artwork"><span>Sakura Village<br>Training Square</span></figure>
         <div class="place-body">
-          <div class="place-kicker"><span>Scene 8A</span><span class="status">Location approved</span></div>
+          <div class="place-kicker"><span>Scene 8A</span><span class="status">Story setting</span></div>
           <h3>Sakura Village — Training Square</h3>
           <p>Rai challenges Raika to protect a villager during a training encounter. The setting belongs to Sakura Village's training grounds, where the meaning of protection becomes more important than winning.</p>
-          <div class="place-note"><p>Canonical setting confirmed. No separate approved location illustration is displayed.</p></div>
+          <div class="place-note"><p>Discover this setting in the comic.</p></div>
         </div>
       </article>
       
       
-      <article class="place" data-kind="approved">
+      <article class="place" id="outside-sakura-tree" data-kind="story">
         <figure class="place-media place-media--abstract" aria-label="Decorative title graphic; not canonical environment artwork"><span>Under the<br>Sakura Tree</span></figure>
         <div class="place-body">
-          <div class="place-kicker"><span>Scene 17</span><span class="status">Location corrected &amp; approved</span></div>
+          <div class="place-kicker"><span>Scene 17</span><span class="status">Story setting</span></div>
           <h3>Outside Sakura Village — Under the Sakura Tree</h3>
-          <p>A Sakura tree at the outskirts of the village. The approved location correction places this scene outside the village, not in its center.</p>
-          <div class="place-note"><p>The corrected location is locked; a dedicated approved environmental illustration is not yet displayed.</p></div>
+          <p>A Sakura tree at the outskirts of the village. The tree stands outside the village, away from its center.</p>
+          <div class="place-note"><p>Discover this setting in the comic.</p></div>
         </div>
       </article>
-      <article class="place" data-kind="approved setting">
+      <article class="place" id="rai-family-tea-room" data-kind="story">
         <figure class="place-media place-media--abstract" aria-label="Decorative title graphic; not canonical environment artwork"><span>The House<br>of Rai</span></figure>
         <div class="place-body">
-          <div class="place-kicker"><span>Family sequence · Images 5–8</span><span class="status">Visual setting locked</span></div>
+          <div class="place-kicker"><span>Family sequence · Images 5–8</span><span class="status">Family home</span></div>
           <h3>House of Rai — Family Tea Room</h3>
-          <p>A traditional Japanese-style room with tatami, a low tea table, tea utensils and shoji screens. The same room must stay visually continuous throughout the family tea sequence.</p>
-          <div class="place-note"><p>The environment's design rules are canonically locked; no unverified standalone illustration is used.</p></div>
+          <p>A traditional Japanese-style room with tatami, a low tea table, tea utensils and shoji screens. It is the setting of the family tea sequence.</p>
+          <div class="place-note"><p>Discover this setting in the comic.</p></div>
         </div>
       </article>
-      <article class="place" data-kind="approved">
-        <figure class="place-media place-media--abstract" aria-label="Text-only placeholder; image pending explicit approval"><span>The Mountain of<br>the Wicked Lions</span></figure>
+      <article class="place" id="wicked-lions-mountain" data-kind="story">
+        <figure class="place-media place-media--abstract" aria-label="Decorative title graphic"><span>The Mountain of<br>the Wicked Lions</span></figure>
         <div class="place-body">
-          <div class="place-kicker"><span>Opening prophecy · scenes from pages 2–4</span><span class="status">Location canon</span></div>
+          <div class="place-kicker"><span>Opening prophecy · scenes from pages 2–4</span><span class="status">Story setting</span></div>
           <h3>The Mountain of the Wicked Lions</h3>
-          <p>A distant mountain landscape seen in Medoshi's opening prophecy sequence. Its depiction is documented through the approved comic pages, rather than a separate location concept image.</p>
-          <div class="place-note"><p>No location image is displayed. A dedicated image must be approved in the chat before publication.</p></div>
+          <p>A distant mountain landscape seen in Medoshi's opening prophecy sequence. It appears in the opening comic pages.</p>
+          <div class="place-note"><p>Discover this setting in the comic.</p></div>
         </div>
       </article>
     </div>
-    <aside class="world-note" aria-label="Canon policy"><h3>Canon first. No speculative artwork.</h3><p>Only images explicitly approved in the chat are published: two views of Mount Medoshi, four views of Inazuma Dojo (closed gate, open gate, courtyard and hall), four approved views of the Great Sakura (front, approach, side and tree detail), two views of Sakura Path and six creator-approved views of Shizuka's House (two exterior and four interior), and the approved Sakuranbo School emblem. All school building and court illustrations remain unpublished until individually approved. Other images remain unpublished until reviewed. A story location does not automatically approve any other illustration. Every additional image must first be shown and explicitly approved in the chat. Other website sections remain unchanged.</p></aside>
+    <aside class="world-note" aria-label="About the world gallery"><h3>Discover more of Reishin</h3><p>Explore the characters, symbols and traditions behind these places. <a class="text-link" href="index.html#characters">Meet the characters →</a> · <a class="text-link" href="symbols.html">Explore the symbols →</a></p></aside>
   </div></main>
   <footer class="footer"><div class="wrap"><span>© 2026 RAIKA — The Legacy of Reishin.</span><a href="index.html">Return to the official website</a></div></footer>
 
@@ -365,11 +398,21 @@
   (() => {
     const filters=[...document.querySelectorAll('.filter')];
     const cards=[...document.querySelectorAll('.place')];
-    filters.forEach(button=>button.addEventListener('click',()=>{
-      const kind=button.dataset.filter;
-      filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
-      cards.forEach(card=>{card.hidden=kind!=='all'&&!card.dataset.kind.split(' ').includes(kind);});
-    }));
+    const illustrated=[...document.querySelectorAll('[data-location-gallery]')];
+    const indexLinks=[...document.querySelectorAll('[data-index-kind]')];
+    function applyFilter(kind){
+      filters.forEach(item=>item.setAttribute('aria-pressed',String(item.dataset.filter===kind)));
+      cards.forEach(card=>{card.hidden=kind==='gallery';});
+      illustrated.forEach(card=>{card.hidden=kind==='story';});
+      indexLinks.forEach(link=>{link.hidden=kind!=='all'&&link.dataset.indexKind!==kind;});
+      document.getElementById('more-locations').hidden=kind==='gallery';
+    }
+    filters.forEach(button=>button.addEventListener('click',()=>applyFilter(button.dataset.filter)));
+    function revealHash(){
+      const target=document.getElementById(location.hash.slice(1));
+      if(target&&(target.hidden||target.closest('[hidden]'))){applyFilter('all');target.scrollIntoView({block:'start'});}
+    }
+    window.addEventListener('hashchange',revealHash);
     const dialog=document.getElementById('location-lightbox');
     const lightboxArt=document.getElementById('lightbox-art');
     let activeGallery=null;
@@ -393,6 +436,10 @@
       const title=section.querySelector('.viewer-view-name');
       const description=section.querySelector('.viewer-view-description');
       section.style.setProperty('--thumb-count',String(buttons.length));
+      if(buttons.length===1){
+        section.querySelector('.viewer-actions').hidden=true;
+        section.querySelector('.viewer-thumbs').hidden=true;
+      }
       const gallery={section,buttons,image,index:0,requestId:0};
       async function update(next){
         gallery.index=(next+buttons.length)%buttons.length;
@@ -404,7 +451,7 @@
         let src=chosen.dataset.src;
         if(!src){
           try{src=await getInteriorImage();}catch(error){
-            if(request===gallery.requestId){description.textContent='Approved interior image is temporarily unavailable.';}
+            if(request===gallery.requestId){description.textContent='The interior view is temporarily unavailable.';}
             return;
           }
         }
@@ -418,6 +465,8 @@
       section.querySelector('[data-next]').addEventListener('click',()=>update(gallery.index+1));
       section.querySelector('[data-expand]').addEventListener('click',()=>{
         activeGallery=gallery;
+        document.getElementById('lightbox-prev').hidden=buttons.length<2;
+        document.getElementById('lightbox-next').hidden=buttons.length<2;
         lightboxArt.src=image.src;lightboxArt.alt=image.alt;
         document.getElementById('lightbox-location').textContent=section.querySelector('h3').textContent;
         document.getElementById('lightbox-caption').textContent=title.textContent;
@@ -433,7 +482,7 @@
     document.getElementById('lightbox-next').addEventListener('click',()=>activeGallery?.update(activeGallery.index+1));
     dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
     document.addEventListener('keydown',event=>{
-      if(!dialog.open||!activeGallery)return;
+      if(!dialog.open||!activeGallery||activeGallery.buttons.length<2)return;
       if(event.key==='ArrowRight')activeGallery.update(activeGallery.index+1);
       if(event.key==='ArrowLeft')activeGallery.update(activeGallery.index-1);
     });
