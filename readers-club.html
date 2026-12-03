@@ -78,12 +78,64 @@ footer a{color:var(--gold)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
+<link rel="stylesheet" href="raika-navigation.css?v=1">
+<script src="raika-navigation.js?v=1" defer></script>
 </head>
 <body>
-<header><div class="wrap"><nav aria-label="Main navigation">
-<a class="brand" href="index.html">RAI<span>K</span>A</a>
-<div class="navlinks"><a href="index.html">Home</a><a href="index.html#characters">Characters</a><a href="index.html#comic">Read free comic</a></div>
-</nav></div></header>
+<header id="raika-site-header" class="raika-site-header">
+  <div class="wrap raika-nav-shell">
+    <a class="brand raika-brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
+    <button type="button" class="raika-menu-toggle" aria-expanded="false" aria-controls="raika-main-nav" hidden><span class="raika-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+    <nav id="raika-main-nav" aria-label="Main navigation">
+      <details class="raika-nav-group">
+        <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#story">The Story</a>
+          <a href="index.html#comic">Read the Comic</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Characters<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#characters">House of Rai</a>
+          <a href="index.html#house-konga">House Kōnga</a>
+          <a href="index.html#sakura-guard">Sakura Village Guard</a>
+          <a href="index.html#lion-kingdom-guard">Lion Kingdom Guard</a>
+          <a href="index.html#village-citizens">Village Citizens</a>
+          <a href="index.html#world-characters">Other Characters</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The World<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="locations.html">Locations</a>
+          <a href="symbols.html">Symbols</a>
+          <a href="index.html#dojo-kazan">Dojo Kazan</a>
+          <a href="index.html#kongendo-masters">Kongendō Masters</a>
+          <a href="index.html#monkey-tribe">Monkey Tribe</a>
+          <a href="index.html#rhino-tribe">Rhino Tribe</a>
+          <a href="index.html#eternal-shadow-uniform">Eternal Shadow Order</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The Armory<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="armory.html">Armor & Equipment</a>
+          <a href="index.html#eternal-shadow-uniform">Shinobi Uniform</a>
+        </div>
+      </details>
+      <details class="raika-nav-group" data-current-group="true">
+        <summary>Community<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="readers-club.html" aria-current="page">Readers Club</a>
+          <a href="pencil-sketches.html">Pencil Art</a>
+          <a href="index.html#support">Support</a>
+          <a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
 <main>
 <section class="hero">
 <img class="hero-art" src="raika-canonical-user-20261107.png" alt="Raika, the canonical white rabbit samurai heroine">

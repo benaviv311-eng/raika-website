@@ -25,9 +25,64 @@ main{padding:70px 0 100px}.section-top{display:flex;align-items:flex-end;justify
 .kongendo-symbols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.kongendo-symbol-card{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:16px}.kongendo-symbol-thumb{display:block;width:100%;aspect-ratio:1;border:1px solid #b891587a;border-radius:8px;background:#10251c;overflow:hidden}.kongendo-symbol-card h3{margin:0 0 7px}.kongendo-symbol-card p{margin:0}.kongendo-dialog-symbols{display:grid;gap:12px;margin-top:22px}.kongendo-dialog-symbols .kongendo-symbol-card{grid-template-columns:88px minmax(0,1fr);padding:12px;border:1px solid #d8ad6533;border-radius:6px;background:#17221c}.kongendo-dialog-symbols h3{font:700 15px Cinzel,Georgia,serif;color:#dfbe87}.kongendo-dialog-symbols p{margin:0}@media(max-width:760px){.kongendo-symbols{grid-template-columns:1fr}.kongendo-symbol-card{grid-template-columns:86px minmax(0,1fr);gap:12px;padding:15px}.kongendo-dialog-symbols .kongendo-symbol-card{grid-template-columns:72px minmax(0,1fr)}}
 .crest--monkey{margin-top:34px;background:linear-gradient(115deg,#272019,#14251b);border-color:#b891587a}.crest--monkey .crest-art{background:radial-gradient(circle at 50% 40%,#344832,#111a15 75%)}.crest--monkey .crest-art img{box-shadow:none;filter:drop-shadow(0 14px 23px #0009)}
 </style>
+<link rel="stylesheet" href="raika-navigation.css?v=1">
+<script src="raika-navigation.js?v=1" defer></script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="index.html#top">RAI<span>K</span>A</a><nav class="navlinks" aria-label="Main navigation"><a href="index.html#story">Story</a><a href="index.html#characters">Characters</a><a href="locations.html">Locations</a><a href="symbols.html" aria-current="page">Symbols</a><a href="pencil-sketches.html">Pencil Art</a><a href="index.html#comic">Read Comic</a></nav></div></header>
+<header id="raika-site-header" class="raika-site-header">
+  <div class="wrap raika-nav-shell">
+    <a class="brand raika-brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
+    <button type="button" class="raika-menu-toggle" aria-expanded="false" aria-controls="raika-main-nav" hidden><span class="raika-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+    <nav id="raika-main-nav" aria-label="Main navigation">
+      <details class="raika-nav-group">
+        <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#story">The Story</a>
+          <a href="index.html#comic">Read the Comic</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Characters<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#characters">House of Rai</a>
+          <a href="index.html#house-konga">House Kōnga</a>
+          <a href="index.html#sakura-guard">Sakura Village Guard</a>
+          <a href="index.html#lion-kingdom-guard">Lion Kingdom Guard</a>
+          <a href="index.html#village-citizens">Village Citizens</a>
+          <a href="index.html#world-characters">Other Characters</a>
+        </div>
+      </details>
+      <details class="raika-nav-group" data-current-group="true">
+        <summary>The World<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="locations.html">Locations</a>
+          <a href="symbols.html" aria-current="page">Symbols</a>
+          <a href="index.html#dojo-kazan">Dojo Kazan</a>
+          <a href="index.html#kongendo-masters">Kongendō Masters</a>
+          <a href="index.html#monkey-tribe">Monkey Tribe</a>
+          <a href="index.html#rhino-tribe">Rhino Tribe</a>
+          <a href="index.html#eternal-shadow-uniform">Eternal Shadow Order</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The Armory<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="armory.html">Armor & Equipment</a>
+          <a href="index.html#eternal-shadow-uniform">Shinobi Uniform</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Community<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="readers-club.html">Readers Club</a>
+          <a href="pencil-sketches.html">Pencil Art</a>
+          <a href="index.html#support">Support</a>
+          <a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
 <section class="hero"><div class="wrap"><div class="eyebrow">THE WORLD OF REISHIN / CANON ARCHIVE</div><h1>SYMBOLS &amp;<br>CRESTS</h1><p>Every kingdom leaves its mark. Discover the official insignia, meanings and visual traditions that shape the world of RAIKA — The Legacy of Reishin.</p><a class="back" href="locations.html">Explore the locations →</a></div></section>
 <main class="wrap" id="archive"><div class="section-top"><div><div class="eyebrow">Official canon</div><h2>Kingdom and tribal insignia</h2></div><p>Only artwork expressly approved for the canon is documented here. Additional symbols will appear after their design is approved.</p></div>
 <div class="pills" aria-label="Symbol categories"><span class="pill active">Kingdoms, Tribes &amp; Houses</span><span class="pill">10 approved crests</span></div>

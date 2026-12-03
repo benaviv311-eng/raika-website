@@ -5,7 +5,62 @@
 #inuziama-armor .art img{object-fit:contain;max-width:100%;max-height:100%}#inuziama-detail .details img{display:block;width:100%;height:540px;max-height:65vh;object-fit:contain}
 #sakura-guard-armor .art img{object-fit:contain;max-width:100%;max-height:100%}#sakura-guard-detail .details img{display:block;width:100%;height:540px;max-height:65vh;object-fit:contain}
 #inuziama-uniform .art img{object-fit:contain;max-width:100%;max-height:100%}#inuziama-uniform-detail .details img{display:block;width:100%;height:540px;max-height:65vh;object-fit:contain}
-</style></head><body><header><div class="wrap"><a class="brand" href="index.html">RAIKA<span>.</span></a><nav aria-label="Main navigation"><a href="index.html#characters">Characters</a><a href="locations.html">Locations</a><a href="symbols.html">Symbols</a><a href="armory.html" aria-current="page">The Armory</a><a href="index.html#comic">Read</a></nav></div></header>
+</style><link rel="stylesheet" href="raika-navigation.css?v=1">
+<script src="raika-navigation.js?v=1" defer></script>
+</head><body><header id="raika-site-header" class="raika-site-header">
+  <div class="wrap raika-nav-shell">
+    <a class="brand raika-brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
+    <button type="button" class="raika-menu-toggle" aria-expanded="false" aria-controls="raika-main-nav" hidden><span class="raika-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+    <nav id="raika-main-nav" aria-label="Main navigation">
+      <details class="raika-nav-group">
+        <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#story">The Story</a>
+          <a href="index.html#comic">Read the Comic</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Characters<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#characters">House of Rai</a>
+          <a href="index.html#house-konga">House Kōnga</a>
+          <a href="index.html#sakura-guard">Sakura Village Guard</a>
+          <a href="index.html#lion-kingdom-guard">Lion Kingdom Guard</a>
+          <a href="index.html#village-citizens">Village Citizens</a>
+          <a href="index.html#world-characters">Other Characters</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The World<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="locations.html">Locations</a>
+          <a href="symbols.html">Symbols</a>
+          <a href="index.html#dojo-kazan">Dojo Kazan</a>
+          <a href="index.html#kongendo-masters">Kongendō Masters</a>
+          <a href="index.html#monkey-tribe">Monkey Tribe</a>
+          <a href="index.html#rhino-tribe">Rhino Tribe</a>
+          <a href="index.html#eternal-shadow-uniform">Eternal Shadow Order</a>
+        </div>
+      </details>
+      <details class="raika-nav-group" data-current-group="true">
+        <summary>The Armory<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="armory.html" aria-current="page">Armor & Equipment</a>
+          <a href="index.html#eternal-shadow-uniform">Shinobi Uniform</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Community<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="readers-club.html">Readers Club</a>
+          <a href="pencil-sketches.html">Pencil Art</a>
+          <a href="index.html#support">Support</a>
+          <a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
 <section class="hero"><div class="wrap"><span class="eyebrow">The Legacy of Reishin · World Archive</span><h1>The Armory</h1><p>Discover the armor, attire, weapons and treasured objects of Raika's world. Explore the craftsmanship and symbols that distinguish its kingdoms and warriors.</p></div></section>
 <main><div class="wrap"><span class="eyebrow">Collection</span><h2>Explore the equipment</h2><div class="filters" role="group" aria-label="Equipment categories"><button class="filter" data-category="All" aria-pressed="true">All</button><button class="filter" data-category="Armor" aria-pressed="false">Armor</button><button class="filter" data-category="Attire" aria-pressed="false">Attire</button><button class="filter" data-category="Weapons" aria-pressed="false">Weapons</button><button class="filter" data-category="Accessories" aria-pressed="false">Accessories</button><button class="filter" data-category="Artifacts" aria-pressed="false">Artifacts</button></div><div class="toolbar"><label for="kingdom">Kingdom / school</label><select id="kingdom"><option value="All">All kingdoms and schools</option><option value="Lion Kingdom">Lion Kingdom</option><option value="Dojo Kazan">Dojo Kazan</option><option value="Sakura Village">Sakura Village</option></select><span id="count" role="status">5 items</span></div>
 <div class="catalog"><article class="item" id="lion-tactical-armor" data-category="Armor" data-kingdom="Lion Kingdom"><div class="art"><img src="armory/lion-tactical-armor.png" alt="Black and gold Lion Kingdom armor with crimson garments and helmet" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Armor artwork awaiting upload.</div></div><div class="body"><span class="eyebrow">Lion Kingdom · Armor</span><h3>Tactical Armor</h3><p>Dark plated armor, gold lion motifs and crimson attire. A full wearable set, without weapons or extra equipment.</p><button class="btn" id="explore">Explore</button></div></article><article class="item" data-category="Attire" data-kingdom="Lion Kingdom"><div class="art"><img src="armory/royal-lion-dojo-gi-front.png" alt="Royal Lion Dojo Gi front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Approved artwork awaiting upload.</div></div><div class="body"><span class="eyebrow">Lion Kingdom · Attire</span><h3>Royal Lion Dojo Gi</h3><p>Official training attire of the Royal Dojo: black and crimson fabric, gold embroidery and the lion emblem without the royal conquest crest.</p><button class="btn" data-open="dojo-detail">Explore</button></div></article><article class="item" id="kazan-uniform" data-category="Attire" data-kingdom="Dojo Kazan"><div class="art"><img src="armory/kazan-uniform-front.png" alt="Dojo Kazan training uniform, front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Artwork unavailable.</div></div><div class="body"><span class="eyebrow">Dojo Kazan · Attire</span><h3>Kazan Dojo — Training Uniform</h3><p>Basalt-gray patterned gi with orange lava-like seams, red edging and the hexagonal flame emblem on the left chest.</p><button class="btn" data-open="kazan-detail">Explore</button></div></article><article class="item" id="inuziama-uniform" data-category="Attire" data-kingdom="Sakura Village"><div class="art"><img src="armory/inuziama-uniform-front.png" alt="Dojo Inuziama training uniform, front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Artwork unavailable.</div></div><div class="body"><span class="eyebrow">Sakura Village · Dojo Inuziama · Attire</span><h3>Inuziama Dojo — Training Uniform</h3><p>Deep-blue patterned gi, pale-gray collar and wraps, olive sash and a golden lightning emblem on the left chest.</p><button class="btn" data-open="inuziama-uniform-detail">Explore</button></div></article><article class="item" id="inuziama-armor" data-category="Armor" data-kingdom="Sakura Village"><div class="art"><img loading="lazy" src="armory/inuziama-armor-front.png" alt="Dojo Inuziama elite armor — front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Artwork unavailable.</div></div><div class="body"><span class="eyebrow">Sakura Village · Dojo Inuziama · Armor</span><h3>Inuziama Elite Armor</h3><p>The armor of Rai’s elite unit: midnight-blue plates, antique gold trim, and the full Inuziama crest across the chest.</p><button class="btn" data-open="inuziama-detail">Explore</button></div></article><article class="item" id="inuziama-light-armor" data-category="Armor" data-kingdom="Sakura Village"><div class="art"><img loading="lazy" src="armory/inuziama-light-armor-front.png" alt="Dojo Inuziama light armor — front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Artwork unavailable.</div></div><div class="body"><span class="eyebrow">Sakura Village · Dojo Inuziama · Armor</span><h3>Inuziama Light Armor</h3><p>Forest-green segmented armor with brown bindings, ivory sleeves and a golden lightning emblem.</p><button class="btn" data-open="inuziama-light-detail">Explore</button></div></article><article class="item" id="sakura-guard-armor" data-category="Armor" data-kingdom="Sakura Village"><div class="art"><img loading="lazy" src="armory/sakura-guard-armor-front.png" alt="Sakura Village guard armor — front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Artwork unavailable.</div></div><div class="body"><span class="eyebrow">Sakura Village · Armor</span><h3>Sakura Village Guard Armor</h3><p>Forest-green armor with burgundy cords, golden edges and the village’s cherry-blossom crest.</p><button class="btn" data-open="sakura-guard-detail">Explore</button></div></article></div><div class="empty" id="empty" hidden>No items have been added to this category yet.</div></div></main>

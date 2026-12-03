@@ -115,12 +115,64 @@
     .lightbox-foot button{border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;padding:7px 14px}
     @media(max-width:740px){.location-viewer{padding:0 10px 12px}.viewer-caption{padding:18px 2px}.viewer-caption h4{font-size:19px}.viewer-thumbs{gap:6px}.viewer-thumb{padding:4px;font-size:10px}.viewer-thumb span:last-child{padding:2px}.viewer-expand{padding:8px 10px;font-size:11px}.viewer-overlay{left:8px;right:8px;bottom:8px}}
   </style>
+<link rel="stylesheet" href="raika-navigation.css?v=1">
+<script src="raika-navigation.js?v=1" defer></script>
 </head>
 <body>
-  <header><div class="wrap">
-    <a class="brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
-    <nav class="navlinks" aria-label="Main navigation"><a href="index.html#story">Story</a><a href="index.html#characters">Characters</a><a href="symbols.html">Symbols</a><a href="pencil-sketches.html">Pencil Art</a><a href="index.html#comic">Read</a></nav>
-  </div></header>
+  <header id="raika-site-header" class="raika-site-header">
+  <div class="wrap raika-nav-shell">
+    <a class="brand raika-brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
+    <button type="button" class="raika-menu-toggle" aria-expanded="false" aria-controls="raika-main-nav" hidden><span class="raika-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+    <nav id="raika-main-nav" aria-label="Main navigation">
+      <details class="raika-nav-group">
+        <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#story">The Story</a>
+          <a href="index.html#comic">Read the Comic</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Characters<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#characters">House of Rai</a>
+          <a href="index.html#house-konga">House Kōnga</a>
+          <a href="index.html#sakura-guard">Sakura Village Guard</a>
+          <a href="index.html#lion-kingdom-guard">Lion Kingdom Guard</a>
+          <a href="index.html#village-citizens">Village Citizens</a>
+          <a href="index.html#world-characters">Other Characters</a>
+        </div>
+      </details>
+      <details class="raika-nav-group" data-current-group="true">
+        <summary>The World<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="locations.html" aria-current="page">Locations</a>
+          <a href="symbols.html">Symbols</a>
+          <a href="index.html#dojo-kazan">Dojo Kazan</a>
+          <a href="index.html#kongendo-masters">Kongendō Masters</a>
+          <a href="index.html#monkey-tribe">Monkey Tribe</a>
+          <a href="index.html#rhino-tribe">Rhino Tribe</a>
+          <a href="index.html#eternal-shadow-uniform">Eternal Shadow Order</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The Armory<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="armory.html">Armor & Equipment</a>
+          <a href="index.html#eternal-shadow-uniform">Shinobi Uniform</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Community<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="readers-club.html">Readers Club</a>
+          <a href="pencil-sketches.html">Pencil Art</a>
+          <a href="index.html#support">Support</a>
+          <a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
   <section class="hero" aria-labelledby="page-title"><div class="wrap">
     <div class="eyebrow">The Legacy of Reishin / Canon World</div>
     <h1 id="page-title">Places of <span style="color:var(--gold)">Reishin</span></h1>

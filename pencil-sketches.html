@@ -22,8 +22,63 @@ dialog{border:1px solid #d8ad6570;outline:none;border-radius:6px;padding:18px;ba
 .flipbook-copy p{color:var(--soft);line-height:1.8;font-size:14px}
 .flipbook-copy .sketch-status{margin-top:12px}
 @media(max-width:740px){.flipbook-card{grid-template-columns:1fr;padding:12px;gap:16px}.flipbook-copy{padding:5px 8px 15px}.flipbook-gallery{padding:42px 0 58px}}
-</style></head>
-<body><header><div class="wrap nav"><a class="brand" href="index.html#top">RAI<span>K</span>A</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#characters">Characters</a><a href="locations.html">Locations</a><a href="symbols.html">Symbols</a><a href="pencil-sketches.html" aria-current="page">Pencil Sketches</a></nav></div></header>
+</style><link rel="stylesheet" href="raika-navigation.css?v=1">
+<script src="raika-navigation.js?v=1" defer></script>
+</head>
+<body><header id="raika-site-header" class="raika-site-header">
+  <div class="wrap raika-nav-shell">
+    <a class="brand raika-brand" href="index.html#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
+    <button type="button" class="raika-menu-toggle" aria-expanded="false" aria-controls="raika-main-nav" hidden><span class="raika-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+    <nav id="raika-main-nav" aria-label="Main navigation">
+      <details class="raika-nav-group">
+        <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#story">The Story</a>
+          <a href="index.html#comic">Read the Comic</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>Characters<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="index.html#characters">House of Rai</a>
+          <a href="index.html#house-konga">House Kōnga</a>
+          <a href="index.html#sakura-guard">Sakura Village Guard</a>
+          <a href="index.html#lion-kingdom-guard">Lion Kingdom Guard</a>
+          <a href="index.html#village-citizens">Village Citizens</a>
+          <a href="index.html#world-characters">Other Characters</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The World<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="locations.html">Locations</a>
+          <a href="symbols.html">Symbols</a>
+          <a href="index.html#dojo-kazan">Dojo Kazan</a>
+          <a href="index.html#kongendo-masters">Kongendō Masters</a>
+          <a href="index.html#monkey-tribe">Monkey Tribe</a>
+          <a href="index.html#rhino-tribe">Rhino Tribe</a>
+          <a href="index.html#eternal-shadow-uniform">Eternal Shadow Order</a>
+        </div>
+      </details>
+      <details class="raika-nav-group">
+        <summary>The Armory<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="armory.html">Armor & Equipment</a>
+          <a href="index.html#eternal-shadow-uniform">Shinobi Uniform</a>
+        </div>
+      </details>
+      <details class="raika-nav-group" data-current-group="true">
+        <summary>Community<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
+        <div class="raika-nav-panel">
+          <a href="readers-club.html">Readers Club</a>
+          <a href="pencil-sketches.html" aria-current="page">Pencil Art</a>
+          <a href="index.html#support">Support</a>
+          <a href="https://www.instagram.com/raika.samurairabbit/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
 <main><section class="hero"><div class="wrap hero-inner"><div class="eyebrow">RAIKA · ART COLLECTION · VOLUME 01</div><h1>Pencil Sketches</h1><p>Before the movement, before the color — the lines that reveal a character. A growing collection of carefully approved graphite illustrations from the world of RAIKA.</p><div class="line" aria-hidden="true"></div></div></section>
 <section class="work" id="character-sketches"><div class="wrap"><div class="workhead"><div><div class="eyebrow">Collection 01 / Character studies</div><h2>Character Sketches</h2></div><p>02 APPROVED WORKS</p></div><div class="sketch-grid"><article class="sketch-card" id="sensei-rai">
     <div class="sketch-sheet"><button class="sketch-open" type="button" data-open="0" aria-label="View Sensei Rai pencil sketch in full">
