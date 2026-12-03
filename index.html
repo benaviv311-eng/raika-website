@@ -479,6 +479,50 @@
 </style>
 <link rel="stylesheet" href="raika-navigation.css?v=1">
 <script src="raika-navigation.js?v=1" defer></script>
+<style id="raika-hero-standard">
+/* Hero — independent editorial layout. Original canonical artwork remains untouched. */
+#top.hero{position:relative;display:block;min-height:0;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 79% 43%,#294638 0%,#15261e 38%,#0c1312 78%);border-bottom:1px solid rgba(216,173,101,.20)}
+#top.hero::after{content:none}
+#top.hero .hero-shell{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(20px,4vw,64px);max-width:1280px;width:100%;min-height:clamp(550px,calc(100svh - 76px),740px);padding:clamp(24px,4vw,62px) clamp(24px,5vw,68px)}
+#top.hero .hero-inner{position:relative;z-index:1;min-width:0;max-width:none;padding:clamp(16px,3vw,38px) 0}
+#top.hero .eyebrow{font-size:11px;letter-spacing:.22em;line-height:1.5;color:#d8ad65}
+#top.hero h1{font-size:clamp(70px,9vw,124px);font-weight:900;line-height:.98;letter-spacing:.035em;margin:16px 0 0;color:#f4f0e7}
+#top.hero h1 small{font-size:clamp(18px,2.4vw,30px);line-height:1.25;letter-spacing:.055em;color:#e1be83;margin-top:13px}
+#top.hero .hero-rule{width:90px;height:1px;background:linear-gradient(90deg,#d8ad65,transparent);margin:25px 0 20px}
+#top.hero .hero-motto{font:600 clamp(18px,2.1vw,25px)/1.45 Cinzel,Georgia,serif;max-width:31ch;color:#f4f0e7;margin:0 0 12px}
+#top.hero .hero-description{font-size:clamp(14px,1.4vw,17px);line-height:1.7;max-width:46ch;color:#c0c5bb;margin:0}
+#top.hero .hero-actions{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-top:25px}
+#top.hero .hero-actions .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 17px;font-size:11px;letter-spacing:.065em;line-height:1.4;border-radius:5px;text-align:center}
+#top.hero .hero-actions .btn.primary{background:#d8ad65;border-color:#d8ad65;color:#101713}
+#top.hero .hero-actions .btn.primary:hover{background:#efd09a;border-color:#efd09a}
+#top.hero .hero-purchase{background:#101a16b8;color:#f0d29b;border-color:#d8ad6588}
+#top.hero .hero-purchase:hover{background:#25372b;border-color:#e6bf7d}
+#top.hero .hero-note{color:#b4b8ad;font-size:12px;line-height:1.5;margin-top:10px}
+#top.hero .hero-support{display:inline-flex;gap:7px;align-items:center;color:#e0be84;font-size:13px;line-height:1.5;padding:8px 0;margin-top:12px;border-bottom:1px solid transparent}
+#top.hero .hero-support:hover{border-bottom-color:#d8ad65}
+#top.hero a:focus-visible{outline:2px solid #f0d29b;outline-offset:4px}
+#top.hero .hero-visual{display:grid;place-items:center;min-width:0;align-self:stretch;position:relative;min-height:0}
+#top.hero .hero-art{display:block;position:static;width:100%;height:auto;max-width:100%;max-height:clamp(440px,calc(100svh - 120px),690px);aspect-ratio:2/3;object-fit:contain;object-position:center;opacity:1;filter:none;border-radius:10px}
+@media(max-width:760px){
+ #top.hero .hero-shell{grid-template-columns:minmax(0,1fr);min-height:0;gap:22px;padding:28px 20px 24px}
+ #top.hero .hero-inner{padding:6px 0 0;text-align:center}
+ #top.hero .eyebrow{font-size:10px;letter-spacing:.16em}
+ #top.hero h1{font-size:clamp(58px,15vw,94px);margin-top:12px}
+ #top.hero h1 small{font-size:clamp(17px,4.6vw,24px);margin-top:9px}
+ #top.hero .hero-rule{margin:19px auto 15px}
+ #top.hero .hero-motto{font-size:clamp(16px,4.4vw,21px);margin:0 auto 9px}
+ #top.hero .hero-description{font-size:14px;line-height:1.6;margin:auto}
+ #top.hero .hero-actions{justify-content:center;margin-top:19px;gap:8px}
+ #top.hero .hero-actions .btn{min-height:47px;padding:12px 14px}
+ #top.hero .hero-support{margin-top:6px}
+ #top.hero .hero-visual{width:min(100%,380px);margin-inline:auto}
+ #top.hero .hero-art{max-height:min(64svh,500px);width:100%;height:auto;border-radius:8px}
+}
+@media(max-width:420px){
+ #top.hero .hero-actions{display:grid;grid-template-columns:1fr;max-width:340px;margin-inline:auto}
+ #top.hero .hero-actions .btn{width:100%}
+}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -532,7 +576,26 @@
       </details>
     </nav>
   </div>
-</header><main><section class="hero" id="top"><img class="hero-art" src="raika-hero-blue-2026.svg" alt="Raika, white rabbit samurai in blue training robes with golden lightning emblem"><div class="wrap"><div class="hero-inner"><div class="eyebrow">An original samurai fantasy</div><h1>RAIKA<small>The Legacy of Reishin</small></h1><p>Strength to fight. Wisdom to protect. Enter a world of ancient traditions, impossible choices, and a young warrior finding her path.</p><div class="buttons"><a class="btn primary" href="#comic">Read the free comic</a><a class="btn" href="https://ko-fi.com/s/f037b4cede" target="_blank" rel="noopener noreferrer">Buy the Prologue – $4.99 ↗</a><a class="btn" href="#support">Support the journey</a></div></div></div></section><section class="section" id="story"><div class="wrap"><div class="eyebrow">The world of Raika</div><h2>A legend begins with a choice.</h2><p>Beyond the mountain paths, clans and warriors carry stories of honor, loyalty, and sacrifice. Raika's journey is only beginning.</p><div class="cards"><div class="card"><strong>01</strong><h3>The Warrior</h3><p>Meet Raika: a young rabbit samurai learning that courage is more than strength.</p></div><div class="card"><strong>02</strong><h3>The Legacy</h3><p>Training, family, and ancient teachings shape the path ahead.</p></div><div class="card"><strong>03</strong><h3>The Journey</h3><p>Discover an original fantasy universe through illustrated comic storytelling.</p></div></div><div class="buttons"><a class="btn" href="locations.html">Explore canon locations</a></div></div></section><section class="section" id="characters"><div class="wrap"><div class="eyebrow">The family behind the legend</div><h2>HOUSE OF RAI</h2><p>Family · Strength · Wisdom · Legacy</p><div class="family-carousel" id="family-carousel" role="region" aria-roledescription="carousel" aria-label="Rai's family">
+</header><main><section class="hero" id="top" aria-labelledby="raika-hero-title">
+  <div class="wrap hero-shell">
+    <div class="hero-inner">
+      <div class="eyebrow">An original samurai fantasy</div>
+      <h1 id="raika-hero-title">RAIKA<small>The Legacy of Reishin</small></h1>
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-motto">Strength to fight. Wisdom to protect.</p>
+      <p class="hero-description">Enter a world of ancient traditions, impossible choices, and a young warrior finding her path.</p>
+      <div class="buttons hero-actions">
+        <a class="btn primary" href="#comic">Read the free comic <span aria-hidden="true">→</span></a>
+        <a class="btn hero-purchase" href="https://ko-fi.com/s/f037b4cede" target="_blank" rel="noopener noreferrer">Buy the Prologue – $4.99 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-note">Free preview · No payment required</div>
+      <a class="hero-support" href="#support">Support the journey <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-art" src="raika-hero-blue-2026.svg" width="1024" height="1536" alt="Raika, white rabbit samurai in blue training robes with golden lightning emblem" decoding="async" fetchpriority="high">
+    </div>
+  </div>
+</section><section class="section" id="story"><div class="wrap"><div class="eyebrow">The world of Raika</div><h2>A legend begins with a choice.</h2><p>Beyond the mountain paths, clans and warriors carry stories of honor, loyalty, and sacrifice. Raika's journey is only beginning.</p><div class="cards"><div class="card"><strong>01</strong><h3>The Warrior</h3><p>Meet Raika: a young rabbit samurai learning that courage is more than strength.</p></div><div class="card"><strong>02</strong><h3>The Legacy</h3><p>Training, family, and ancient teachings shape the path ahead.</p></div><div class="card"><strong>03</strong><h3>The Journey</h3><p>Discover an original fantasy universe through illustrated comic storytelling.</p></div></div><div class="buttons"><a class="btn" href="locations.html">Explore canon locations</a></div></div></section><section class="section" id="characters"><div class="wrap"><div class="eyebrow">The family behind the legend</div><h2>HOUSE OF RAI</h2><p>Family · Strength · Wisdom · Legacy</p><div class="family-carousel" id="family-carousel" role="region" aria-roledescription="carousel" aria-label="Rai's family">
 <div class="family-carousel-shell">
 <button class="family-arrow family-arrow-prev" type="button" id="family-prev" aria-label="Previous family member" title="Previous family member">‹</button>
 <div class="character-gallery family-slides" id="family-slides">
