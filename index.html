@@ -523,6 +523,27 @@
  #top.hero .hero-actions .btn{width:100%}
 }
 </style>
+
+<style id="nazo-sairen-first-meeting-style">
+#nazo-sairen-encounter{background:radial-gradient(ellipse at 18% 18%,#22362b 0%,#101b16 52%,#0b1210 100%);border-top:1px solid rgba(216,173,101,.25);border-bottom:1px solid rgba(216,173,101,.25)}
+#nazo-sairen-encounter .nazo-scene-layout{display:grid;grid-template-columns:minmax(230px,.76fr) minmax(0,1.24fr);gap:clamp(24px,4vw,64px);align-items:start}
+#nazo-sairen-encounter .nazo-scene-intro{position:sticky;top:86px}
+#nazo-sairen-encounter h2{font-family:Cinzel,Georgia,serif;font-size:clamp(27px,3.6vw,46px);line-height:1.18;color:#f1dbb3;margin:15px 0}
+#nazo-sairen-encounter .nazo-scene-intro p{color:#d1d2c7;line-height:1.8}
+#nazo-sairen-encounter .nazo-scene-note{color:#d5b47d;font-size:13px;letter-spacing:.025em;margin-top:22px}
+#nazo-sairen-encounter .nazo-scene-box{background:linear-gradient(160deg,#1a2921,#101b16 92%);border:1px solid rgba(216,173,101,.34);border-radius:14px;padding:clamp(20px,3.5vw,42px);box-shadow:0 16px 60px #0005}
+#nazo-sairen-encounter .nazo-scene-he{font-family:Arial,"Noto Sans Hebrew",sans-serif;direction:rtl;text-align:right}
+#nazo-sairen-encounter .nazo-scene-he h3{color:#f0d6a5;font-size:clamp(22px,2.7vw,31px);margin:0 0 17px}
+#nazo-sairen-encounter .nazo-stage{font-size:15px;color:#c5c8bf;line-height:1.95;font-style:italic;margin:0 0 25px}
+#nazo-sairen-encounter .nazo-line{display:grid;grid-template-columns:80px 1fr;gap:14px;margin:0 0 15px;line-height:1.85;font-size:clamp(15px,1.55vw,18px);color:#f2eee4}
+#nazo-sairen-encounter .nazo-speaker{color:#d9ae6b;font-weight:700}
+#nazo-sairen-encounter .nazo-final{margin-top:25px;border-right:3px solid #d8ad65;padding-right:18px;color:#f0d6a5}
+#nazo-sairen-encounter .nazo-translation{margin-top:25px;border-top:1px solid #d8ad6540;padding-top:20px}
+#nazo-sairen-encounter .nazo-translation summary{cursor:pointer;color:#d8ad65;font-weight:700;letter-spacing:.02em;list-style:revert}
+#nazo-sairen-encounter .nazo-translation p{font-size:15px;line-height:1.85;color:#e4e0d6;margin:14px 0}
+#nazo-sairen-encounter .nazo-translation strong{color:#d8ad65}
+@media(max-width:760px){#nazo-sairen-encounter .nazo-scene-layout{grid-template-columns:1fr;gap:16px}#nazo-sairen-encounter .nazo-scene-intro{position:static}#nazo-sairen-encounter .nazo-line{grid-template-columns:62px 1fr;gap:7px}}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -532,6 +553,7 @@
         <summary>The Story<span class="raika-nav-chevron" aria-hidden="true"></span></summary>
         <div class="raika-nav-panel">
           <a href="#story">The Story</a>
+          <a href="#nazo-sairen-encounter">Nazo &amp; Sairen</a>
           <a href="#comic">Read the Comic</a>
         </div>
       </details>
@@ -595,7 +617,55 @@
       <img class="hero-art" src="raika-hero-blue-2026.svg" width="1024" height="1536" alt="Raika, white rabbit samurai in blue training robes with golden lightning emblem" decoding="async" fetchpriority="high">
     </div>
   </div>
-</section><section class="section" id="story"><div class="wrap"><div class="eyebrow">The world of Raika</div><h2>A legend begins with a choice.</h2><p>Beyond the mountain paths, clans and warriors carry stories of honor, loyalty, and sacrifice. Raika's journey is only beginning.</p><div class="cards"><div class="card"><strong>01</strong><h3>The Warrior</h3><p>Meet Raika: a young rabbit samurai learning that courage is more than strength.</p></div><div class="card"><strong>02</strong><h3>The Legacy</h3><p>Training, family, and ancient teachings shape the path ahead.</p></div><div class="card"><strong>03</strong><h3>The Journey</h3><p>Discover an original fantasy universe through illustrated comic storytelling.</p></div></div><div class="buttons"><a class="btn" href="locations.html">Explore canon locations</a></div></div></section><section class="section" id="characters"><div class="wrap"><div class="eyebrow">The family behind the legend</div><h2>HOUSE OF RAI</h2><p>Family · Strength · Wisdom · Legacy</p><div class="family-carousel" id="family-carousel" role="region" aria-roledescription="carousel" aria-label="Rai's family">
+</section><section class="section" id="story"><div class="wrap"><div class="eyebrow">The world of Raika</div><h2>A legend begins with a choice.</h2><p>Beyond the mountain paths, clans and warriors carry stories of honor, loyalty, and sacrifice. Raika's journey is only beginning.</p><div class="cards"><div class="card"><strong>01</strong><h3>The Warrior</h3><p>Meet Raika: a young rabbit samurai learning that courage is more than strength.</p></div><div class="card"><strong>02</strong><h3>The Legacy</h3><p>Training, family, and ancient teachings shape the path ahead.</p></div><div class="card"><strong>03</strong><h3>The Journey</h3><p>Discover an original fantasy universe through illustrated comic storytelling.</p></div></div><div class="buttons"><a class="btn" href="locations.html">Explore canon locations</a><a class="btn" href="#nazo-sairen-encounter">Nazo &amp; Sairen · First Meeting</a></div></div></section>
+<section class="section" id="nazo-sairen-encounter" aria-labelledby="nazo-scene-title">
+  <div class="wrap nazo-scene-layout">
+    <div class="nazo-scene-intro">
+      <div class="eyebrow">THE WHITE STONE · A STORY FROM THE MOUSE TRIBES</div>
+      <h2 id="nazo-scene-title">What the tribe failed to see.</h2>
+      <p>At eight years old, Nazo Yokan was considered too small and too weak to succeed. A rigged trial sent him to an area believed safe, where snakes lay in ambush. After his rescue, the ancient master Sairen asks a question that changes Nazo's life.</p>
+      <p class="nazo-scene-note">Nazo Yokan &amp; Sensei Sairen · Their first meeting</p>
+    </div>
+    <div class="nazo-scene-box">
+      <article class="nazo-scene-he" lang="he" dir="rtl" aria-label="המפגש הראשון של נאזו יוקאן וסייארן">
+        <h3>האבן הלבנה — המפגש הראשון</h3>
+        <p class="nazo-stage">נאזו בן השמונה יושב מול סייארן לאחר החילוץ. הוא מותש, בגדיו קרועים, ובכף ידו הוא מחזיק בחוזקה את האבן הלבנה.</p>
+        <p class="nazo-stage">סייארן מתבונן בו.</p>
+        <p class="nazo-line"><span class="nazo-speaker">סייארן</span><span>״מאיזה שבט אתה, ילד?״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">נאזו</span><span>״בומון.״</span></p>
+        <p class="nazo-stage">סייארן מביט בו שוב.</p>
+        <p class="nazo-line"><span class="nazo-speaker">סייארן</span><span>״בומון... שבט הלוחמים המסתגלים.״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">נאזו</span><span>״אני לא ממש לוחם.״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">סייארן</span><span>״ומי אמר לך זאת?״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">נאזו</span><span>״כולם.״</span></p>
+        <p class="nazo-stage">סייארן מבחין באבן שבידו.</p>
+        <p class="nazo-line"><span class="nazo-speaker">סייארן</span><span>״מה אתה מחזיק?״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">נאזו</span><span>״המשימה שלי. הייתי צריך להביא אותה הביתה.״</span></p>
+        <p class="nazo-line"><span class="nazo-speaker">סייארן</span><span>״ואחרי כל מה שעברת, עדיין שמרת עליה?״</span></p>
+        <p class="nazo-stage">נאזו מהנהן. סייארן מחייך קלות.</p>
+        <p class="nazo-line nazo-final"><span class="nazo-speaker">סייארן</span><span>״מעניין. הם לימדו אותך להסתגל, אך לא הבחינו שאתה כבר עושה זאת.״</span></p>
+      </article>
+      <details class="nazo-translation" lang="en">
+        <summary>Read the scene in English</summary>
+        <p><em>Eight-year-old Nazo sits before Sairen after his rescue. Exhausted and dressed in torn clothes, he holds a small white stone tightly in his palm. Sairen looks at him.</em></p>
+        <p><strong>Sairen:</strong> “Which tribe are you from, child?”</p>
+        <p><strong>Nazo:</strong> “Bumon.”</p>
+        <p><em>Sairen studies him again.</em></p>
+        <p><strong>Sairen:</strong> “Bumon… the tribe of adaptable warriors.”</p>
+        <p><strong>Nazo:</strong> “I'm not much of a warrior.”</p>
+        <p><strong>Sairen:</strong> “And who told you that?”</p>
+        <p><strong>Nazo:</strong> “Everyone.”</p>
+        <p><em>Sairen notices the stone in his hand.</em></p>
+        <p><strong>Sairen:</strong> “What are you holding?”</p>
+        <p><strong>Nazo:</strong> “My assignment. I was supposed to bring it home.”</p>
+        <p><strong>Sairen:</strong> “And after everything you've been through, you still kept it?”</p>
+        <p><em>Nazo nods. Sairen smiles faintly.</em></p>
+        <p><strong>Sairen:</strong> “Interesting. They taught you to adapt, but failed to notice you were already doing it.”</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section" id="characters"><div class="wrap"><div class="eyebrow">The family behind the legend</div><h2>HOUSE OF RAI</h2><p>Family · Strength · Wisdom · Legacy</p><div class="family-carousel" id="family-carousel" role="region" aria-roledescription="carousel" aria-label="Rai's family">
 <div class="family-carousel-shell">
 <button class="family-arrow family-arrow-prev" type="button" id="family-prev" aria-label="Previous family member" title="Previous family member">‹</button>
 <div class="character-gallery family-slides" id="family-slides">
