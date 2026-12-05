@@ -1,0 +1,74 @@
+name: Publish approved Kyugen Type B field uniform
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-kyugen-field-uniform.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install Pillow
+        run: python -m pip install -q pillow
+      - name: Archive approved Kyugen uniform views and integrate gallery
+        env:
+          FRONT_IMAGE_URL: 'https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2Fa0b02cf7-ebb8-46a1-bcf1-f062e223f47d/watermark:F/width:133?csig=AAAAAAAAAAAAAAAAAAAAAKuMl2Oh7PUntKmthhznnu2SVDhGkw2iFCsSKh82Jm5K&exp=1796517392&osig=AAAAAAAAAAAAAAAAAAAAAP5FkpVAdFeyIgth98njVn6Zx_R-PFWNxobiOnT4E-oY&signer=media-rpc&token=AAIAAU0AJGEwYjAyY2Y3LWViYjgtNDZhMS1iY2YxLWYwNjJlMjIzZjQ3ZAAAAAABokjH7oCDS1AzBO-DnOiKnFDhDPUL--PIbMrvTAefWcyhoHAnjw&x-canva-quality=thumbnail'
+          BACK_IMAGE_URL: 'https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2F533764de-8966-4094-84cc-637a40dcf1a4/watermark:F/width:133?csig=AAAAAAAAAAAAAAAAAAAAAOeaasd-yCh1XVG2v39WsnFFCsbQPevpiTt_KQJrIoBY&exp=1796518928&osig=AAAAAAAAAAAAAAAAAAAAAKNMcUNTBFzPPcMSX4zRTdLQMsdPBq7I_KnRrdGkD9wZ&signer=media-rpc&token=AAIAAU0AJDUzMzc2NGRlLTg5NjYtNDA5NC04NGNjLTYzN2E0MGRjZjFhNAAAAAABokjfXoChTezWKdbDOrCFCah6lsBWJzkQgwnaW1OACoiGIPG1VA&x-canva-quality=thumbnail'
+        run: |
+          python - <<'PY'
+          from urllib.request import urlopen, Request
+          from PIL import Image
+          from io import BytesIO
+          from pathlib import Path
+          import os
+          for view in ('front','back'):
+              url=os.environ[view.upper()+'_IMAGE_URL']
+              with urlopen(Request(url,headers={'User-Agent':'RAIKA-Website-Asset-Installer'}),timeout=30) as r:
+                  b=r.read(2000000)
+              im=Image.open(BytesIO(b)).convert('RGBA')
+              assert im.size[0]>=130 and im.size[1]>=195, (view,im.size)
+              assert im.getextrema()[3][0]==0, 'Image has no transparent background'
+              im=im.resize((768,1152),Image.Resampling.LANCZOS)
+              dest=Path('armory')/('kyugen-field-uniform-'+view+'.webp')
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              im.save(dest,format='WEBP',quality=95,method=6)
+              print(view,'archived',dest.stat().st_size,'bytes (source preview at 133x200)')
+          path=Path('armory.html')
+          s=path.read_text()
+          if 'id="kyugen-field-uniform"' not in s:
+              s=s.replace('<option value="Bomon">Bomon</option>', '<option value="Bomon">Bomon</option><option value="Kyugen">Kyugen Army</option>',1)
+              s=s.replace('<span id="count" role="status">8 items</span>','<span id="count" role="status">9 items</span>',1)
+              card="""<article class="item" id="kyugen-field-uniform" data-category="Attire" data-kingdom="Kyugen"><div class="art"><img loading="lazy" src="armory/kyugen-field-uniform-front.webp" width="768" height="1152" alt="Kyugen Army standard field and training uniform — front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder" hidden>Uniform image is unavailable.</div></div><div class="body"><span class="eyebrow">Kyugen · Unified Mouse Army · Field Attire</span><h3>Kyugen Army — Field Uniform (Type B)</h3><p>Forest-green camouflage field uniform with a flexible hood, overlapping military-samurai collar, built-in elbow and knee guards, one belt and reinforced combat boots. No insignia or external bags.</p><button class="btn" type="button" data-open="kyugen-field-detail">Explore front &amp; back</button></div></article>"""
+              anchor='<article class="item" id="bomon-elite-uniform"'
+              assert anchor in s
+              s=s.replace(anchor,card+anchor,1)
+              dialog="""<dialog id="kyugen-field-detail" aria-labelledby="kyugen-field-title"><div class="dialog-head"><div><span class="eyebrow">Kyugen · The Unified Mouse Army · Standard Field Attire</span><h2 id="kyugen-field-title">Kyugen Army — Field Uniform (Type B)</h2></div><button class="close" type="button" data-close aria-label="Close Kyugen uniform">Close</button></div><div class="details"><div><div class="filters" role="group" aria-label="Kyugen field uniform views"><button type="button" class="filter kyugen-field-view" data-view="front" aria-pressed="true">Front</button><button type="button" class="filter kyugen-field-view" data-view="back" aria-pressed="false">Back</button></div><img id="kyugen-field-art" src="armory/kyugen-field-uniform-front.webp" width="768" height="1152" alt="Kyugen field uniform front view" onerror="this.hidden=true;this.nextElementSibling.hidden=false" onload="this.hidden=false;this.nextElementSibling.hidden=true"><p class="placeholder" hidden>Uniform image unavailable.</p><p class="gallery-note" id="kyugen-field-caption">Front view · Uniform only, no wearer</p></div><dl><dt>Army</dt><dd>Kyugen — the unified army of the Nine Sources.</dd><dt>Classification</dt><dd>Standard Type B field and training uniform; not the Bomon elite armor.</dd><dt>Materials</dt><dd>Matte forest-green camouflage textile, dark reinforced panels and flexible integrated protection.</dd><dt>Construction</dt><dd>Hood, crossover collar, plain tunic, integrated elbow and knee protection, a single functional belt and samurai-inspired military combat boots.</dd><dt>Emblem</dt><dd>None on this practical field version.</dd><dt>Anatomy</dt><dd>Designed for mouse-tribe warriors with a suitable tail opening.</dd><dt>Weapons</dt><dd>Not included.</dd></dl></div></dialog>"""
+              assert '<dialog id="bomon-elite-detail"' in s
+              s=s.replace('<dialog id="bomon-elite-detail"',dialog+'<dialog id="bomon-elite-detail"',1)
+              script="""const kyugenFieldDetail=document.getElementById('kyugen-field-detail'),kyugenFieldArt=document.getElementById('kyugen-field-art'),kyugenFieldCaption=document.getElementById('kyugen-field-caption'),kyugenFieldTabs=[...kyugenFieldDetail.querySelectorAll('.kyugen-field-view')];kyugenFieldDetail.addEventListener('click',e=>{if(e.target===kyugenFieldDetail)kyugenFieldDetail.close()});kyugenFieldTabs.forEach(b=>b.addEventListener('click',()=>{kyugenFieldTabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));const v=b.dataset.view;kyugenFieldArt.hidden=true;kyugenFieldArt.nextElementSibling.hidden=true;kyugenFieldArt.alt='Kyugen Army field uniform — '+v+' view';kyugenFieldArt.src='armory/kyugen-field-uniform-'+v+'.webp';kyugenFieldCaption.textContent=v==='front'?'Front view · Uniform only, no wearer':'Back view · Uniform only, no wearer'}));
+          """
+              needle='</script></body></html>'
+              assert needle in s
+              s=s.replace(needle,script+needle,1)
+              path.write_text(s)
+          assert 'id="kyugen-field-uniform"' in path.read_text()
+          assert 'id="kyugen-field-detail"' in path.read_text()
+          assert (Path('armory')/'kyugen-field-uniform-front.webp').exists()
+          assert (Path('armory')/'kyugen-field-uniform-back.webp').exists()
+          print('Kyugen Armory page and front/back gallery prepared')
+          
+          PY
+      - name: Commit images and Armory entry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add armory/kyugen-field-uniform-front.webp armory/kyugen-field-uniform-back.webp armory.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish Kyugen Army Type B field uniform front and back"
+          git pull --rebase origin main
+          git push origin HEAD:main
