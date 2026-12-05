@@ -1,0 +1,34 @@
+name: Probe Kyugen artwork sources
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/probe-kyugen-artwork.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check availability of full-resolution approved images
+        env:
+          FRONT_URL: 'https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2Fa0b02cf7-ebb8-46a1-bcf1-f062e223f47d/watermark:F/width:133?csig=AAAAAAAAAAAAAAAAAAAAAKuMl2Oh7PUntKmthhznnu2SVDhGkw2iFCsSKh82Jm5K&exp=1796517392&osig=AAAAAAAAAAAAAAAAAAAAAP5FkpVAdFeyIgth98njVn6Zx_R-PFWNxobiOnT4E-oY&signer=media-rpc&token=AAIAAU0AJGEwYjAyY2Y3LWViYjgtNDZhMS1iY2YxLWYwNjJlMjIzZjQ3ZAAAAAABokjH7oCDS1AzBO-DnOiKnFDhDPUL--PIbMrvTAefWcyhoHAnjw&x-canva-quality=thumbnail'
+          BACK_URL: 'https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2F533764de-8966-4094-84cc-637a40dcf1a4/watermark:F/width:133?csig=AAAAAAAAAAAAAAAAAAAAAOeaasd-yCh1XVG2v39WsnFFCsbQPevpiTt_KQJrIoBY&exp=1796518928&osig=AAAAAAAAAAAAAAAAAAAAAKNMcUNTBFzPPcMSX4zRTdLQMsdPBq7I_KnRrdGkD9wZ&signer=media-rpc&token=AAIAAU0AJDUzMzc2NGRlLTg5NjYtNDA5NC04NGNjLTYzN2E0MGRjZjFhNAAAAAABokjfXoChTezWKdbDOrCFCah6lsBWJzkQgwnaW1OACoiGIPG1VA&x-canva-quality=thumbnail'
+        run: |
+          python - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlparse,urlunparse
+          import io,os
+          from PIL import Image
+          for view in ('FRONT','BACK'):
+              signed=os.environ[view+'_URL']
+              high=signed.replace('/height:200/','/height:1536/').replace('/width:133?','/width:1024?')
+              for label,url in [('signed thumbnail',signed),('signed high-res path',high),('high-res without csig',high.replace('csig=', 'unused='))]:
+                  try:
+                      with urlopen(Request(url,headers={'User-Agent':'RAIKA-asset-archive/1.0'}),timeout=25) as resp:
+                          raw=resp.read(12000000)
+                      im=Image.open(io.BytesIO(raw))
+                      print(view,label,im.size,len(raw), 'mode',im.mode)
+                  except Exception as e:
+                      print(view,label,'failed:',str(e)[:160])
+          PY
