@@ -523,6 +523,46 @@
  #top.hero .hero-actions .btn{width:100%}
 }
 </style>
+<style id="raika-profile-character-navigation">
+#character-profile.gallery-standard .profile-navigation{
+ position:sticky;top:0;z-index:12;display:flex;align-items:center;gap:12px;
+ padding:10px 14px;background:#14221bf5;border-bottom:1px solid rgba(216,173,101,.28);
+}
+#character-profile.gallery-standard .profile-character-nav{
+ flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;
+}
+#character-profile.gallery-standard .profile-character-nav[data-single="true"]{grid-template-columns:minmax(0,1fr)}
+#character-profile.gallery-standard .profile-character-current{display:grid;gap:3px;min-width:0;text-align:center;overflow-wrap:anywhere}
+#character-profile.gallery-standard .profile-character-section{font:700 10px/1.3 'DM Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d8ad65}
+#character-profile.gallery-standard .profile-character-name{font:700 clamp(14px,2vw,20px)/1.3 Cinzel,Georgia,serif;color:#f4f0e7}
+#character-profile.gallery-standard .profile-character-counter{font:500 11px/1.3 'DM Sans',sans-serif;color:#b4b8ad}
+#character-profile.gallery-standard .profile-character-arrow{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:44px;min-height:44px;
+ padding:7px 10px;border:1px solid #d8ad657a;border-radius:6px;background:#101a16;color:#e7c58f;cursor:pointer;
+ font:600 11px/1.2 'DM Sans',sans-serif;
+}
+#character-profile.gallery-standard .profile-character-arrow span[aria-hidden]{font:400 27px/1 Georgia,serif}
+#character-profile.gallery-standard .profile-character-arrow:hover{background:#d8ad65;color:#101713}
+#character-profile.gallery-standard .profile-character-arrow:focus-visible{outline:2px solid #f1d49b;outline-offset:2px}
+#character-profile.gallery-standard .profile-navigation .profile-close{
+ position:static;float:none;flex:none;left:auto;right:auto;top:auto;margin:0;width:38px;height:38px;
+}
+#character-profile.gallery-standard .profile-character-arrow[hidden],
+#character-profile.gallery-standard .profile-traits[hidden]{display:none!important}
+#character-profile.gallery-standard.profile-full-figure .profile-art{height:min(calc(91dvh - 86px),1050px)}
+#character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(calc(91dvh - 86px),1050px)}
+@media(max-width:620px){
+ #character-profile.gallery-standard .profile-navigation{padding:8px;gap:7px}
+ #character-profile.gallery-standard .profile-character-nav{gap:6px}
+ #character-profile.gallery-standard .profile-character-arrow{width:42px;min-width:42px;padding:4px}
+ #character-profile.gallery-standard .profile-character-arrow-text{display:none}
+ #character-profile.gallery-standard .profile-character-section{font-size:9px;letter-spacing:.06em}
+ #character-profile.gallery-standard .profile-character-name{font-size:14px}
+ #character-profile.gallery-standard .profile-navigation .profile-close{width:34px;height:34px;font-size:23px}
+ #character-profile.gallery-standard.profile-full-figure .profile-art,
+ #character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(calc(90dvh - 78px),860px)}
+}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -701,15 +741,15 @@
       </article>
       <article class="character" id="kanatoko">
         <div class="character-media" style="display:none"><img loading="eager" decoding="async" src="kanatoko-approved.png" width="1086" height="1448" alt="Kanatoko — The Anvil, in Lion Kingdom armor with her double-ended spear" onload="this.parentElement.style.display='flex'" onerror="this.parentElement.style.display='none'"></div>
-        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Rank 2</div><h3>Kanatoko — The Anvil</h3><p>Elegant, calculating and technically precise, Kanatoko uses her formidable strength only when necessary. A former student of Sensei Rai and the younger sister of Kanazuchi, she carries a double-ended tactical spear that can split in two.</p></div>
+        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Rank 2</div><h3>Kanatoko — The Anvil</h3><p>Elegant, calculating and technically precise, Kanatoko uses her formidable strength only when necessary. A former student of Sensei Rai and the younger sister of Kanazuchi, she carries a double-ended tactical spear that can split in two.</p><button type="button" class="profile-trigger" data-character="kanatoko" aria-label="Explore Kanatoko's character profile">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
       <article class="character" id="kanazuchi">
         <div class="character-media" style="display:none"><img loading="eager" decoding="async" src="kanazuchi-approved.png" width="1024" height="1536" alt="Kanazuchi — The Hammer, in Lion Kingdom armor with two hammer-axes" onload="this.parentElement.style.display='flex'" onerror="this.parentElement.style.display='none'"></div>
-        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Rank 2</div><h3>Kanazuchi — The Hammer</h3><p>Wild and unpredictable in combat, yet disciplined as a soldier, Kanazuchi is a former student of Sensei Rai and the elder brother of Kanatoko. He wields two matching battle hammers.</p></div>
+        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Rank 2</div><h3>Kanazuchi — The Hammer</h3><p>Wild and unpredictable in combat, yet disciplined as a soldier, Kanazuchi is a former student of Sensei Rai and the elder brother of Kanatoko. He wields two matching battle hammers.</p><button type="button" class="profile-trigger" data-character="kanazuchi" aria-label="Explore Kanazuchi's character profile">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
       <article class="character" id="nonki-guard">
         <div class="character-media" style="display:none"><img loading="eager" decoding="async" src="world-characters/nonki/nonki-lion-guard-approved.png" width="995" height="1535" alt="Young Nonki in Lion Kingdom armor, carrying his kanabo, throwing knives and chain" onload="this.parentElement.style.display='flex'" onerror="this.parentElement.style.display='none'"></div>
-        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Former Warrior</div><h3>Nonki — Warrior Era</h3><p>Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.</p><button type="button" class="profile-trigger" id="nonki-guard-gallery-trigger" data-character="nonkiGuard" style="display:none" aria-label="Explore Nonki's four combat poses">Explore character <span aria-hidden="true">↗</span></button></div>
+        <div class="character-body"><div class="character-role">Lion Kingdom Guard · Former Warrior</div><h3>Nonki — Warrior Era</h3><p>Nonki in his younger warrior days, wearing the black, crimson and gold armor of the Lion Kingdom and carrying his kanabo, throwing knives and chain.</p><button type="button" class="profile-trigger" id="nonki-guard-gallery-trigger" data-character="nonkiGuard" aria-label="Explore Nonki's character profile">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
         </div>
         <button class="family-arrow family-arrow-next" type="button" id="lion-guard-next" aria-label="Next Lion Kingdom Guard member" title="Next character">›</button>
@@ -1131,7 +1171,18 @@
 </section>
 
 <dialog class="profile-dialog gallery-standard" id="character-profile" aria-labelledby="profile-heading" aria-describedby="profile-description">
-  <button class="profile-close" type="button" aria-label="Close character profile">×</button>
+  <div class="profile-navigation">
+    <div class="profile-character-nav" id="profile-character-nav" role="group" aria-label="Navigate characters in this section">
+      <button class="profile-character-arrow" id="profile-character-prev" type="button" aria-label="Previous character"><span aria-hidden="true">‹</span><span class="profile-character-arrow-text">Previous</span></button>
+      <div class="profile-character-current" aria-live="polite" aria-atomic="true">
+        <span id="profile-character-section" class="profile-character-section"></span>
+        <span id="profile-character-name" class="profile-character-name"></span>
+        <span id="profile-character-counter" class="profile-character-counter"></span>
+      </div>
+      <button class="profile-character-arrow" id="profile-character-next" type="button" aria-label="Next character"><span class="profile-character-arrow-text">Next</span><span aria-hidden="true">›</span></button>
+    </div>
+    <button class="profile-close" type="button" aria-label="Close character profile">×</button>
+  </div>
   <div class="profile-layout">
     <div class="profile-visual">
       <div class="profile-art">
@@ -1913,6 +1964,63 @@
   let activeVariants = [];
   let activeVariantIndex = 0;
   let lastTrigger = null;
+  let activeCharacters = [];
+  let activeCharacterIndex = 0;
+  let activeCharacterSection = "";
+  const characterNav = document.getElementById("profile-character-nav");
+  const characterPrev = document.getElementById("profile-character-prev");
+  const characterNext = document.getElementById("profile-character-next");
+  function cardProfile(button){
+    const key = button.dataset.character;
+    const info = data[key];
+    if(info && (key !== "nonkiGuard" || button.dataset.variantsReady === "true"))return info;
+    // Portrait-only fallback: use existing published card text and artwork, never invent poses.
+    const card = button.closest(".character");
+    if(!card)return null;
+    const img = card.querySelector(".character-media img");
+    const title = card.querySelector("h3");
+    if(!img || !title)return null;
+    const role = card.querySelector(".character-role");
+    const description = Array.from(card.querySelectorAll(".character-body p")).map(p=>p.textContent.trim()).join("\n\n");
+    return {title:title.textContent.trim(),role:role?role.textContent.trim():"",description:info?info.description:description,quote:info?info.quote:"",traits:info?info.traits:"",image:img.getAttribute("src"),alt:img.alt};
+  }
+  function setCharacterRoster(button){
+    const slides = button.closest(".family-slides");
+    const section = button.closest("section");
+    const candidates = slides ? Array.from(slides.querySelectorAll(":scope > .character .profile-trigger")) : [button];
+    activeCharacters = candidates.filter(candidate=>Boolean(cardProfile(candidate)));
+    if(!activeCharacters.includes(button))activeCharacters=[button];
+    activeCharacterIndex = activeCharacters.indexOf(button);
+    activeCharacterSection = section?.querySelector("h2")?.textContent.trim() || "Character Profile";
+  }
+  function renderCharacter(index){
+    if(!activeCharacters.length)return;
+    activeCharacterIndex=(index+activeCharacters.length)%activeCharacters.length;
+    const button=activeCharacters[activeCharacterIndex];
+    const info=cardProfile(button);
+    if(!info)return;
+    if(dialog.dataset.character==="raika")flipbookVideo.pause();
+    document.getElementById("profile-heading").textContent=info.title;
+    document.getElementById("profile-role").textContent=info.role||"";
+    document.getElementById("profile-quote").textContent=info.quote?"“"+info.quote+"”":"";
+    document.getElementById("profile-quote").hidden=!info.quote;
+    document.getElementById("profile-description").textContent=info.description||"";
+    const traits=document.getElementById("profile-traits");
+    traits.textContent=info.traits||"";
+    traits.hidden=!info.traits;
+    dialog.dataset.character=button.dataset.character;
+    dialog.classList.remove("world-profile");
+    flipbook.hidden=dialog.dataset.character!=="raika";
+    characterNav.dataset.single=String(activeCharacters.length<2);
+    characterPrev.hidden=characterNext.hidden=activeCharacters.length<2;
+    document.getElementById("profile-character-section").textContent=activeCharacterSection;
+    document.getElementById("profile-character-name").textContent=info.title;
+    document.getElementById("profile-character-counter").textContent="Character "+(activeCharacterIndex+1)+" / "+activeCharacters.length;
+    showProfileGallery(info);
+    dialog.scrollTop=0;
+  }
+  characterPrev.addEventListener("click",()=>renderCharacter(activeCharacterIndex-1));
+  characterNext.addEventListener("click",()=>renderCharacter(activeCharacterIndex+1));
   portrait.addEventListener("load", function(){portrait.classList.remove("is-changing");});
   portrait.addEventListener("error", function(){portrait.classList.remove("is-changing");});
   function showProfileVariant(index){
@@ -1983,29 +2091,25 @@
     galleryTouchStart = null;
   }, {passive:true});
   dialog.addEventListener("keydown", function(event){
-    if(activeVariants.length < 2 || event.target === flipbookVideo) return;
-    if(event.key === "ArrowLeft"){event.preventDefault();showProfileVariant(activeVariantIndex - 1);}
-    if(event.key === "ArrowRight"){event.preventDefault();showProfileVariant(activeVariantIndex + 1);}
+    if(event.target===flipbookVideo || !["ArrowLeft","ArrowRight"].includes(event.key))return;
+    const delta=event.key==="ArrowLeft"?-1:1;
+    if(characterNav.contains(event.target)){
+      if(activeCharacters.length>1){event.preventDefault();renderCharacter(activeCharacterIndex+delta);}
+    }else if(activeVariants.length>1){
+      event.preventDefault();showProfileVariant(activeVariantIndex+delta);
+    }
   });
   document.querySelectorAll(".profile-trigger").forEach(function(button){
     button.addEventListener("click", function(){
-      const info = data[button.dataset.character];
-      if(!info) return;
-      lastTrigger = button;
-      document.getElementById("profile-heading").textContent = info.title;
-      document.getElementById("profile-role").textContent = info.role;
-      document.getElementById("profile-quote").textContent = "“" + info.quote + "”";
-      document.getElementById("profile-quote").hidden = !info.quote;
-      document.getElementById("profile-description").textContent = info.description;
-      document.getElementById("profile-traits").textContent = info.traits;
-      dialog.dataset.character = button.dataset.character;
-      // Every character uses the shared profile layout; approved wide artwork retains its own fit rules.
-      dialog.classList.remove("world-profile");
-      flipbook.hidden = dialog.dataset.character !== "raika";
+      if(!cardProfile(button))return;
+      lastTrigger=button;
+      setCharacterRoster(button);
       setFullFigureMode(false);
-      showProfileGallery(info);
-      if (typeof dialog.showModal === "function") dialog.showModal();
-      else dialog.setAttribute("open", "");
+      renderCharacter(activeCharacterIndex);
+      if(!dialog.open){
+        if(typeof dialog.showModal==="function")dialog.showModal();
+        else dialog.setAttribute("open","");
+      }
       closeButton.focus();
     });
   });
@@ -2628,4 +2732,4 @@
   else if(getConsent() !== "declined") showConsent();
 })();
 </script>
-<script>(function(){var card=document.getElementById('nonki-guard'),button=document.getElementById('nonki-guard-gallery-trigger');if(!card||!button)return;var paths=["world-characters/nonki/nonki-guard-portrait.webp","world-characters/nonki/nonki-guard-attack-01.webp","world-characters/nonki/nonki-guard-attack-02.webp","world-characters/nonki/nonki-guard-attack-03.webp","world-characters/nonki/nonki-guard-attack-04.webp"];Promise.all(paths.map(function(path){return new Promise(function(resolve){var img=new Image();img.onload=function(){resolve(true)};img.onerror=function(){resolve(false)};img.src=path;});})).then(function(results){if(results.every(Boolean)){var img=card.querySelector('.character-media img');img.src=paths[0];img.width=1010;img.height=1558;img.alt='Young Nonki in Lion Kingdom armor without a helmet';button.style.removeProperty('display');}});})();</script></body></html>
+<script>(function(){var card=document.getElementById('nonki-guard'),button=document.getElementById('nonki-guard-gallery-trigger');if(!card||!button)return;var paths=["world-characters/nonki/nonki-guard-portrait.webp","world-characters/nonki/nonki-guard-attack-01.webp","world-characters/nonki/nonki-guard-attack-02.webp","world-characters/nonki/nonki-guard-attack-03.webp","world-characters/nonki/nonki-guard-attack-04.webp"];Promise.all(paths.map(function(path){return new Promise(function(resolve){var img=new Image();img.onload=function(){resolve(true)};img.onerror=function(){resolve(false)};img.src=path;});})).then(function(results){if(results.every(Boolean)){var img=card.querySelector('.character-media img');img.src=paths[0];img.width=1010;img.height=1558;img.alt='Young Nonki in Lion Kingdom armor without a helmet';button.dataset.variantsReady='true';}});})();</script></body></html>
