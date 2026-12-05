@@ -10,6 +10,8 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - name: Install Pillow
+        run: python -m pip install -q pillow
       - name: Check availability of full-resolution approved images
         env:
           FRONT_URL: 'https://media.canva.com/v2/image-resize/format:PNG/height:200/quality:100/uri:ifs%3A%2F%2FM%2Fa0b02cf7-ebb8-46a1-bcf1-f062e223f47d/watermark:F/width:133?csig=AAAAAAAAAAAAAAAAAAAAAKuMl2Oh7PUntKmthhznnu2SVDhGkw2iFCsSKh82Jm5K&exp=1796517392&osig=AAAAAAAAAAAAAAAAAAAAAP5FkpVAdFeyIgth98njVn6Zx_R-PFWNxobiOnT4E-oY&signer=media-rpc&token=AAIAAU0AJGEwYjAyY2Y3LWViYjgtNDZhMS1iY2YxLWYwNjJlMjIzZjQ3ZAAAAAABokjH7oCDS1AzBO-DnOiKnFDhDPUL--PIbMrvTAefWcyhoHAnjw&x-canva-quality=thumbnail'
