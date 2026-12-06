@@ -1150,7 +1150,7 @@
         <div class="character-role">Unit Commander · Mouse Forest Saga</div>
         <h3>Nazo Yokan</h3>
         <p>A survivor who rebuilds himself and establishes a new military base in Mouse Forest, Nazo commands scouts, crystal-search teams and the defensive line protecting Rabbit Village and the neighboring settlements.</p>
-        <button type="button" class="profile-trigger" data-character="nazoYokan" aria-label="Explore Nazo Yokan's character profile and approved commander portrait">Explore character <span aria-hidden="true">↗</span></button>
+        <button type="button" class="profile-trigger" data-character="nazoYokan" aria-label="Explore Nazo Yokan's four life stages">Explore life stages <span aria-hidden="true">↗</span></button>
       </div>
     </article>
         </div>
@@ -1433,11 +1433,10 @@
       image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png",
       alt: "Approved front-view display portrait of Nazo Yokan as an older mouse commander in olive military uniform, without helmet; the left sleeve covers his above-elbow amputation, with Nine Sources mountain shoulder insignia and a small yellow mouse-and-crossed-cheese-pistols chest emblem",
       variants: [
-        {label: "Commander · Mouse Forest Saga", image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png", alt: "Nazo Yokan as a mature, confident unit commander in olive tactical uniform, after losing his left arm"},
-        {label: "Before Captivity · Age 8", image: "world-characters/nazo-yokan/before-captivity-age-eight.png", alt: "Nazo as a cheerful, stocky eight-year-old mouse before captivity, wearing an olive forest uniform"},
-        {label: "Captivity · Age 8", image: "world-characters/nazo-yokan/captive-age-eight.png", alt: "Young Nazo in torn prison shorts, frightened and chained after capture"},
+        {label: "Age 8 · Before Captivity", image: "world-characters/nazo-yokan/before-captivity-age-eight.png", alt: "Nazo as a cheerful, stocky eight-year-old mouse before captivity, wearing his olive forest uniform"},
+        {label: "Age 8 · Captivity", image: "world-characters/nazo-yokan/captive-age-eight.png", alt: "Young Nazo in torn prison shorts, frightened and chained after capture"},
         {label: "Lion Kingdom · Youth", image: "world-characters/nazo-yokan/lion-kingdom.png", alt: "Young Nazo in the red, black and gold uniform of the Lion Kingdom"},
-        {label: "Forest Field Soldier · Adult", image: "world-characters/nazo-yokan/forest-scout.png", alt: "Adult Nazo in green forest-camouflage military-samurai uniform with hood lowered"}
+        {label: "Mouse Forest · Adult", image: "world-characters/nazo-yokan/forest-scout.png", alt: "Adult Nazo wearing an olive green forest-camouflage military-samurai uniform with the hood resting behind his head"}
       ]
     },
     medoshi: {
@@ -2080,7 +2079,7 @@
     });
     if(!activeVariants.length && info.image)activeVariants = [{label:"Portrait",image:info.image,alt:info.alt}];
     const galleryHeading = gallery.querySelector(".profile-gallery-header span:first-child");
-    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Life Stages" : "Explore Gallery";
+    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Four Life Stages" : "Explore Gallery";
     gallery.hidden = activeVariants.length < 2;
     galleryOptions.dataset.count = String(activeVariants.length);
     variantPrev.hidden = activeVariants.length < 2;
