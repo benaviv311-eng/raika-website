@@ -1145,12 +1145,21 @@
     </article>
 
     <article class="character world-character-card character--nazo-yokan" id="nazo-yokan" hidden>
-      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=86e1bb7e54" width="1024" height="1536" alt="Nazo Yokan, the mature gray-furred mouse commander of Mouse Forest, wearing olive tactical fatigues with a small gold crossed-pistols unit crest; his left sleeve is rolled above his missing forearm"></div>
+      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf" width="1024" height="1536" alt="Nazo Yokan, the mature gray-furred mouse commander of Mouse Forest, wearing olive tactical fatigues with a small gold crossed-pistols unit crest; his left sleeve is rolled above his missing forearm"></div>
       <div class="character-body">
         <div class="character-role">Unit Commander · Mouse Forest Saga</div>
         <h3>Nazo Yokan</h3>
         <p>A survivor who rebuilds himself and establishes a new military base in Mouse Forest, Nazo commands scouts, crystal-search teams and the defensive line protecting Rabbit Village and the neighboring settlements.</p>
         <button type="button" class="profile-trigger" data-character="nazoYokan" aria-label="Explore Nazo Yokan's four life stages">Explore life stages <span aria-hidden="true">↗</span></button>
+      </div>
+    </article>
+    <article class="character world-character-card character--nazo-yokan" id="nazo-team" hidden>
+      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf" width="1024" height="1536" alt="Nazo Yokan, commander and representative of Nazo Team, in his approved olive field uniform"></div>
+      <div class="character-body">
+        <div class="character-role">Military Unit · Mouse Forest</div>
+        <h3>Nazo Team</h3>
+        <p>Led by Nazo Yokan, the team protects neighboring settlements, conducts reconnaissance and searches for the crystal.</p>
+        <button type="button" class="profile-trigger" data-character="nazoTeam" aria-label="Explore Nazo Team">Explore team <span aria-hidden="true">↗</span></button>
       </div>
     </article>
         </div>
@@ -1430,14 +1439,25 @@
       quote: "",
       description: "After years of hardship and his wounded escape from the Lion Kingdom, Nazo reaches Mouse Forest and begins again. He establishes a military base and leads a defensive force that holds positions, scouts the frontier, searches for the crystal and shields Rabbit Village and other settlements. His unit prepares for whatever may come, including a future confrontation with the Lion Kingdom. In this later period of his life he is calmer and more assured: gray fur, piercing amber eyes, weathered scars, subtle silver hair at the temples and a left arm amputated above the elbow. His approved olive field uniform bears the Nine Sources mountain insignia on the left shoulder and the smaller Nazo unit emblem on the right chest.",
       traits: "Defense · Reconnaissance · Crystal Search · Leadership · Resilience",
-      image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=86e1bb7e54",
+      image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf",
       alt: "Approved front-view display portrait of Nazo Yokan as an older mouse commander in olive military uniform, without helmet; the left sleeve covers his above-elbow amputation, with a small gold mouse-and-crossed-pistols chest emblem framed by laurel branches",
       variants: [
+        {label: "Display Portrait · Unit Commander", image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf", alt: "Approved front-view portrait of Nazo Yokan in olive uniform with his left sleeve rolled above the amputation"},
         {label: "Age 8 · Before Captivity", image: "world-characters/nazo-yokan/before-captivity-age-eight.png", alt: "Nazo as a cheerful, stocky eight-year-old mouse before captivity, wearing his olive forest uniform"},
         {label: "Age 8 · Captivity", image: "world-characters/nazo-yokan/captive-age-eight.png", alt: "Young Nazo in torn prison shorts, frightened and chained after capture"},
         {label: "Lion Kingdom · Youth", image: "world-characters/nazo-yokan/lion-kingdom.png", alt: "Young Nazo in the red, black and gold uniform of the Lion Kingdom"},
         {label: "Mouse Forest · Adult", image: "world-characters/nazo-yokan/forest-scout.png", alt: "Adult Nazo wearing an olive green forest-camouflage military-samurai uniform with the hood resting behind his head"}
       ]
+    },
+    nazoTeam: {
+      title: "Nazo Team",
+      role: "Military Unit · Mouse Forest",
+      quote: "",
+      description: "Led by Nazo Yokan, the team holds defensive positions, conducts reconnaissance, searches for the crystal and protects Rabbit Village and neighboring settlements.",
+      traits: "Defense · Reconnaissance · Crystal Search",
+      image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf",
+      alt: "Nazo Yokan, commander of Nazo Team, wearing the approved olive field uniform",
+      variants: [{label: "Commander · Display Portrait", image: "world-characters/nazo-yokan/nazo-yokan-forest-commander-approved.png?v=25b6fbe2cf", alt: "Nazo Yokan in the approved field uniform"}]
     },
     medoshi: {
       title: "Medoshi",
@@ -2079,7 +2099,7 @@
     });
     if(!activeVariants.length && info.image)activeVariants = [{label:"Portrait",image:info.image,alt:info.alt}];
     const galleryHeading = gallery.querySelector(".profile-gallery-header span:first-child");
-    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Four Life Stages" : "Explore Gallery";
+    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Display Portrait & Four Life Stages" : "Explore Gallery";
     gallery.hidden = activeVariants.length < 2;
     galleryOptions.dataset.count = String(activeVariants.length);
     variantPrev.hidden = activeVariants.length < 2;
