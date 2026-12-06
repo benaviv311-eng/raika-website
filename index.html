@@ -563,6 +563,33 @@
  #character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(calc(90dvh - 78px),860px)}
 }
 </style>
+<style id="raika-mortiel-height-standard">
+/* Wide artwork gets the full gallery width; do not crop or transform canonical assets. */
+#world-characters #world-carousel:has(#mortiel-latusha:not([hidden])){width:100%;max-width:1240px}
+#world-characters #world-slides #mortiel-latusha .character-media{height:auto;aspect-ratio:1672/941;min-height:0;padding:4px}
+#world-characters #world-slides #mortiel-latusha .character-media>img{width:100%;height:100%;object-fit:contain;object-position:center}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-layout{grid-template-columns:minmax(0,1fr)}
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:8px}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art{height:auto;min-height:0;aspect-ratio:1672/941;max-height:80dvh}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art #profile-image{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;padding:0!important}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-copy{max-width:100%;width:100%}
+.canon-height-label{color:#d8ad65;font-size:13px;line-height:1.5}
+.canon-height-panel[hidden]{display:none!important}
+.canon-height-panel{margin-top:20px;padding:16px;border:1px solid #d8ad654d;border-radius:8px;background:#14221b}
+.canon-height-panel h3{font-size:17px;color:#e4c38a;margin:0 0 8px}
+.canon-height-panel p{font-size:13px;line-height:1.5;margin:6px 0 12px}
+.canon-height-comparison{display:grid;gap:10px}
+.canon-height-row{display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr) 58px;gap:8px;align-items:center;font-size:12px}
+.canon-height-row strong{font-variant-numeric:tabular-nums;text-align:right;color:#e4c38a}
+.canon-height-track{height:10px;background:#0c1312;border-radius:3px;overflow:hidden}
+.canon-height-track>span{display:block;height:100%;width:var(--height-ratio);background:#d8ad65}
+.canon-height-panel .canon-height-note{font-size:11px;color:#b4b8ad;margin:12px 0 0}
+@media(max-width:620px){
+#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:3px}
+#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art{min-height:0;max-height:none}
+.canon-height-row{grid-template-columns:minmax(0,105px) minmax(0,1fr) 52px;font-size:11px;gap:5px}
+}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -1130,6 +1157,7 @@
       <div class="character-body">
         <div class="character-role">Ancient Ninjutsu Master · Lord of Darkness · Lion Kingdom Ally</div>
         <h3>Mortiel Latusha</h3>
+        <div class="canon-height-label">Canonical height · 2.70 m</div>
         <p>An ancient master and living legend, known as the Lord of Darkness. Under his agreement with the Lion Kingdom, he guards the border territory and protects his family.</p>
         <button type="button" class="profile-trigger" data-character="mortielLatusha" aria-label="Explore Mortiel Latusha's approved character portrait">Explore character <span aria-hidden="true">↗</span></button>
       </div>
@@ -1224,6 +1252,16 @@
       <p class="profile-quote" id="profile-quote">“To fight you need strength; to protect you need wisdom.”</p>
       <p class="profile-description" id="profile-description">A seasoned warrior and devoted father. Rai believes true mastery is shown not only in battle, but in the choices made to protect others.</p>
       <div class="profile-traits" id="profile-traits">Strength · Wisdom · Compassion</div>
+      <section id="profile-height-scale" class="canon-height-panel" aria-labelledby="profile-height-heading" hidden>
+        <h3 id="profile-height-heading">Canonical Height</h3>
+        <p id="profile-height-value"></p>
+        <div class="canon-height-comparison" role="img" aria-label="Mortiel natural form 2.70 meters; Jūgō 3 meters; Mortiel transformed form 4 meters. All bars share the same scale.">
+          <div class="canon-height-row"><span>Mortiel · Natural</span><span class="canon-height-track"><span style="--height-ratio:67.5%"></span></span><strong>2.70 m</strong></div>
+          <div class="canon-height-row"><span>Jūgō</span><span class="canon-height-track"><span style="--height-ratio:75%"></span></span><strong>3.00 m</strong></div>
+          <div class="canon-height-row"><span>Mortiel · Transformed</span><span class="canon-height-track"><span style="--height-ratio:100%"></span></span><strong>4.00 m</strong></div>
+        </div>
+        <p class="canon-height-note">Body height only. Wings, weapons and effects are excluded. Artwork is fitted separately to preserve the complete image.</p>
+      </section>
       <figure class="profile-flipbook" id="raika-flipbook" hidden>
         <figcaption id="raika-flipbook-caption">Pencil flipbook · Raika’s first training step</figcaption>
         <video controls playsinline preload="none" width="600" height="800"
@@ -1508,6 +1546,8 @@
   ]
 },
     mortielLatusha: {
+  "heightMeters": 2.7,
+  "transformedHeightMeters": 4,
   "title": "Mortiel Latusha",
   "role": "Ancient Ninjutsu Master · Lord of Darkness · Lion Kingdom Ally",
   "quote": "始まりに闇、終わりに闇 — Darkness in the beginning, darkness in the end.",
@@ -2054,6 +2094,13 @@
     traits.textContent=info.traits||"";
     traits.hidden=!info.traits;
     dialog.dataset.character=button.dataset.character;
+    const heightPanel=document.getElementById("profile-height-scale");
+    const isMortiel=button.dataset.character==="mortielLatusha";
+    const isJugo=["jugo","jugoRoyalGuard"].includes(button.dataset.character);
+    heightPanel.hidden=!(isMortiel||isJugo);
+    document.getElementById("profile-height-value").textContent=isMortiel
+      ? "Natural form: "+info.heightMeters.toFixed(2)+" m · Transformed form: "+info.transformedHeightMeters.toFixed(2)+" m"
+      : isJugo?"Canonical height: 3.00 m":"";
     dialog.classList.remove("world-profile");
     flipbook.hidden=dialog.dataset.character!=="raika";
     characterNav.dataset.single=String(activeCharacters.length<2);
