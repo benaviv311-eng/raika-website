@@ -650,6 +650,12 @@
 }
 @media(max-width:390px){#character-profile.gallery-standard .profile-gallery-options[data-count]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
+<style id="planned-character-standard">
+.planned-character .planned-character-art{width:100%;height:100%;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:radial-gradient(ellipse at center,rgba(216,173,101,.10),transparent 72%);border:1px dashed rgba(216,173,101,.35);border-radius:10px;color:#d8ad65}
+.planned-character .planned-character-mark{font-size:54px;line-height:1;opacity:.65}
+.planned-character .planned-character-art strong{font:600 20px/1.3 Cinzel,Georgia,serif;letter-spacing:.08em}
+.planned-character .planned-character-art span:last-child{font:400 13px/1.5 'DM Sans',sans-serif;color:#b4b8ad}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -1116,6 +1122,10 @@
         <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/kongendo/shiryobukai-kobushi-approved-v3.webp" width="1024" height="1536" alt="Master Shiryobukai Kobushi, a muscular red kangaroo with old scars, rust-red and gold sleeveless robes, jade sash and ivory training wraps, performing a respectful fist-and-palm salute."></div>
         <div class="character-body"><div class="character-role">Master of Forging · Kongendō</div><h3>Master Shiryobukai Kobushi</h3><p lang="ja">思慮深い拳</p><p>An experienced red kangaroo and master of physical forging in Kongendō. Energetic, demanding and calculating, he specializes in physical reinforcement, explosive power and controlled movement. His distinctive ability synchronizes the flow of Genshiki to temporarily elevate the body's physical systems. He fights without weapons and teaches that strength without judgment is weakness.</p><button type="button" class="profile-trigger" data-character="kongendoShiryobukai" aria-label="Explore Master Shiryobukai Kobushi's portrait">Explore character <span aria-hidden="true">↗</span></button></div>
       </article>
+      <article class="character world-character-card planned-character" id="kongendo-sairan-future" hidden>
+        <div class="character-media"><div class="planned-character-art"><span class="planned-character-mark" aria-hidden="true">◇</span><strong>Coming Soon</strong><span>Character artwork in development</span></div></div>
+        <div class="character-body"><div class="character-role">Kongendō Master · Future · Approx. Age 150</div><h3>Sensei Sairan — Future Version</h3><p>A future depiction of Sairan at approximately 150 years of age. The artwork and details of this version are yet to be developed.</p></div>
+      </article>
         </div>
         <button class="family-arrow family-arrow-next" type="button" id="kongendo-next" aria-label="Next Kongendō master" title="Next character">›</button>
       </div>
@@ -1202,9 +1212,9 @@
     <div class="eyebrow">原初 · The Primordial Beginning</div>
     <h2 id="mages-heading">GENSHO</h2>
     <p>The ancient magical tradition of Gojaku, Medoshi and Dokoran.</p>
-    <div class="family-carousel world-carousel roster-carousel roster-single" id="mages-carousel" role="region" aria-roledescription="carousel" aria-label="Gensho">
+    <div class="family-carousel world-carousel roster-carousel" id="mages-carousel" role="region" aria-roledescription="carousel" aria-label="Gensho">
       <div class="family-carousel-shell">
-        <button class="family-arrow family-arrow-prev" type="button" id="mages-prev" aria-label="Previous member" hidden>‹</button>
+        <button class="family-arrow family-arrow-prev" type="button" id="mages-prev" aria-label="Previous member">‹</button>
         <div class="character-gallery family-slides" id="mages-slides">
 <article class="character world-character-card" id="medoshi">
       <div class="character-media"><img loading="lazy" src="world-characters/portraits/medoshi-cutout.webp" alt="Medoshi, the elderly orange-scaled turtle sage of light with a flowing white beard, cream robes, a wooden staff and shell"></div>
@@ -1215,8 +1225,16 @@
         <button type="button" class="profile-trigger" data-character="medoshi" aria-label="Explore Medoshi's character profile">Explore character <span aria-hidden="true">↗</span></button>
       </div>
     </article>
+      <article class="character world-character-card planned-character" id="gensho-gojaku" hidden>
+        <div class="character-media"><div class="planned-character-art"><span class="planned-character-mark" aria-hidden="true">◇</span><strong>Coming Soon</strong><span>Character artwork in development</span></div></div>
+        <div class="character-body"><div class="character-role">Great Sage · GENSHO</div><h3>Dai Kenja Gojaku</h3><p>Master and teacher of Medoshi and Dokoran.</p></div>
+      </article>
+      <article class="character world-character-card planned-character" id="gensho-dokoran" hidden>
+        <div class="character-media"><div class="planned-character-art"><span class="planned-character-mark" aria-hidden="true">◇</span><strong>Coming Soon</strong><span>Character artwork in development</span></div></div>
+        <div class="character-body"><div class="character-role">Mage · GENSHO</div><h3>Dokoran</h3><p>A disciple of Gojaku whose path diverges from Medoshi’s.</p></div>
+      </article>
         </div>
-        <button class="family-arrow family-arrow-next" type="button" id="mages-next" aria-label="Next member" hidden>›</button>
+        <button class="family-arrow family-arrow-next" type="button" id="mages-next" aria-label="Next member">›</button>
       </div>
       <span class="family-visually-hidden" id="mages-announcement" aria-live="polite" aria-atomic="true"></span>
     </div>
