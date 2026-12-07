@@ -550,7 +550,7 @@
 #character-profile.gallery-standard .profile-character-arrow[hidden],
 #character-profile.gallery-standard .profile-traits[hidden]{display:none!important}
 #character-profile.gallery-standard.profile-full-figure .profile-art{height:min(calc(91dvh - 86px),1050px)}
-#character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(calc(91dvh - 86px),1050px)}
+
 @media(max-width:620px){
  #character-profile.gallery-standard .profile-navigation{padding:8px;gap:7px}
  #character-profile.gallery-standard .profile-character-nav{gap:6px}
@@ -559,20 +559,19 @@
  #character-profile.gallery-standard .profile-character-section{font-size:9px;letter-spacing:.06em}
  #character-profile.gallery-standard .profile-character-name{font-size:14px}
  #character-profile.gallery-standard .profile-navigation .profile-close{width:34px;height:34px;font-size:23px}
- #character-profile.gallery-standard.profile-full-figure .profile-art,
- #character-profile.gallery-standard[data-character="mortielLatusha"].profile-full-figure .profile-art{height:min(calc(90dvh - 78px),860px)}
+ #character-profile.gallery-standard.profile-full-figure .profile-art{height:min(calc(90dvh - 78px),860px)}
 }
 </style>
 <style id="raika-mortiel-height-standard">
 /* Wide artwork gets the full gallery width; do not crop or transform canonical assets. */
-#eternal-shadow-uniform #eternal-shadow-uniform-carousel:has(#mortiel-latusha:not([hidden])){width:100%;max-width:1240px}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha .character-media{height:auto;aspect-ratio:1672/941;min-height:0;padding:4px}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha .character-media>img{width:100%;height:100%;object-fit:contain;object-position:center}
-#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-layout{grid-template-columns:minmax(0,1fr)}
-#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:8px}
-#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art{height:auto;min-height:0;aspect-ratio:1672/941;max-height:80dvh}
-#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art #profile-image{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;padding:0!important}
-#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-copy{max-width:100%;width:100%}
+
+
+
+
+
+
+
+
 .canon-height-label{color:#d8ad65;font-size:13px;line-height:1.5}
 .canon-height-panel[hidden]{display:none!important}
 .canon-height-panel{margin-top:20px;padding:16px;border:1px solid #d8ad654d;border-radius:8px;background:#14221b}
@@ -585,50 +584,12 @@
 .canon-height-track>span{display:block;height:100%;width:var(--height-ratio);background:#d8ad65}
 .canon-height-panel .canon-height-note{font-size:11px;color:#b4b8ad;margin:12px 0 0}
 @media(max-width:620px){
-#character-profile.gallery-standard[data-character="mortielLatusha"] .profile-visual{padding:3px}
-#character-profile.gallery-standard[data-character="mortielLatusha"]:not(.profile-full-figure) .profile-art{min-height:0;max-height:none}
+
+
 .canon-height-row{grid-template-columns:minmax(0,105px) minmax(0,1fr) 52px;font-size:11px;gap:5px}
 }
 </style>
-<style id="mortiel-actual-art-bounds-v2">
-/* Source canvas 1672×941; visible artwork occupies approximately x=205..1345.
-   Full composition fits a safe x=175..1375 viewing window, without editing the PNG. */
-#eternal-shadow-uniform #eternal-shadow-uniform-carousel.mortiel-active{width:100%;max-width:1240px}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha .character-media,
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait .profile-art{
- position:relative!important;display:block!important;box-sizing:border-box!important;
- width:100%!important;height:auto!important;aspect-ratio:1200/960;min-height:0!important;max-height:none!important;
- padding:0!important;overflow:hidden!important;
-}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha .character-media>img,
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait .profile-art #profile-image{
- position:absolute!important;display:block!important;left:50%!important;top:50%!important;
- width:139.333333%!important;height:auto!important;max-width:none!important;max-height:none!important;
- min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;
- transform:translate(-46.3517%,-50%)!important;object-fit:contain!important;
-}
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait .profile-layout{grid-template-columns:minmax(0,1fr)}
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait .profile-art{max-width:1100px;margin-inline:auto}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha.mortiel-body-view .character-media,
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait.mortiel-body-view .profile-art{
- aspect-ratio:auto;height:clamp(420px,80vh,820px)!important;
-}
-#eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha.mortiel-body-view .character-media>img,
-#character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait.mortiel-body-view .profile-art #profile-image{
- width:auto!important;height:97%!important;max-width:none!important;
- transform:translate(-51%,-50%)!important;
-}
-.mortiel-view-toggle{display:block;align-self:center;margin:9px auto 0;padding:10px 16px;min-height:44px;
- border:1px solid #d8ad657a;border-radius:6px;background:#16231d;color:#e7c58f;font:600 13px/1.4 'DM Sans',sans-serif;cursor:pointer}
-.mortiel-view-toggle[hidden]{display:none!important}
-.mortiel-view-toggle:focus-visible{outline:2px solid #f1d49b;outline-offset:3px}
-#character-profile.profile-full-figure #mortiel-profile-view{display:block}
-#character-profile.profile-full-figure #mortiel-profile-view[hidden]{display:none!important}
-@media(max-width:620px){
- #eternal-shadow-uniform #eternal-shadow-uniform-slides #mortiel-latusha.mortiel-body-view .character-media,
- #character-profile.gallery-standard[data-character="mortielLatusha"].mortiel-portrait.mortiel-body-view .profile-art{height:clamp(370px,115vw,510px)!important}
-}
-</style>
+
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -1272,7 +1233,7 @@
     </article>
 <article class="character world-character-card character--mortiel-latusha" id="mortiel-latusha" hidden>
       <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/mortiel-latusha/mortiel-latusha-canonical.png" width="1672" height="941" alt="Mortiel Latusha, an aristocratic black-furred bat with crimson wings, red eyes, gold-trimmed black and burgundy robes, the Primordial Void seal and his twin-fanged polearm"></div>
-      <button type="button" class="mortiel-view-toggle" id="mortiel-card-view" aria-pressed="false">Larger body view</button>
+
       <div class="character-body">
         <div class="character-role">Ancient Ninjutsu Master · Lord of Darkness · Lion Kingdom Ally</div>
         <h3>Mortiel Latusha</h3>
@@ -1332,7 +1293,7 @@
         <button class="profile-variant-arrow prev" id="profile-variant-prev" type="button" aria-label="Previous character variant" hidden>‹</button>
         <button class="profile-variant-arrow next" id="profile-variant-next" type="button" aria-label="Next character variant" hidden>›</button>
       </div>
-      <button type="button" class="mortiel-view-toggle" id="mortiel-profile-view" aria-pressed="false" hidden>Larger body view</button>
+
       <div class="profile-gallery" id="profile-gallery" hidden>
         <div class="profile-gallery-header"><span>Explore Gallery</span><span id="profile-variant-counter" aria-live="polite"></span></div>
         <div class="profile-gallery-options" id="profile-gallery-options" role="group" aria-label="Select character variant"></div>
@@ -2126,16 +2087,6 @@
   const flipbook = document.getElementById("raika-flipbook");
   const flipbookVideo = flipbook.querySelector("video");
   const galleryStage = dialog.querySelector(".profile-art");
-  const mortielCard = document.getElementById("mortiel-latusha");
-  const mortielCardView = document.getElementById("mortiel-card-view");
-  const mortielProfileView = document.getElementById("mortiel-profile-view");
-  function setMortielView(host,control,large){
-    host.classList.toggle("mortiel-body-view",large);
-    control.setAttribute("aria-pressed",String(large));
-    control.textContent=large?"Show full wings & weapon":"Larger body view";
-  }
-  mortielCardView.addEventListener("click",()=>setMortielView(mortielCard,mortielCardView,!mortielCard.classList.contains("mortiel-body-view")));
-  mortielProfileView.addEventListener("click",()=>setMortielView(dialog,mortielProfileView,!dialog.classList.contains("mortiel-body-view")));
   const fullFigureToggle = document.getElementById("profile-full-figure-toggle");
   function setFullFigureMode(enabled){
     dialog.classList.toggle("profile-full-figure", enabled);
@@ -2196,7 +2147,7 @@
     const traits=document.getElementById("profile-traits");
     traits.textContent=info.traits||"";
     traits.hidden=!info.traits;
-    setMortielView(dialog,mortielProfileView,false);
+
     dialog.dataset.character=button.dataset.character;
     const heightPanel=document.getElementById("profile-height-scale");
     const isMortiel=button.dataset.character==="mortielLatusha";
@@ -2223,10 +2174,6 @@
     if(!activeVariants.length) return;
     activeVariantIndex = (index + activeVariants.length) % activeVariants.length;
     const variant = activeVariants[activeVariantIndex];
-    const isMortielPortrait=dialog.dataset.character==="mortielLatusha" && variant.image.split("?")[0]==="world-characters/mortiel-latusha/mortiel-latusha-canonical.png";
-    dialog.classList.toggle("mortiel-portrait",isMortielPortrait);
-    mortielProfileView.hidden=!isMortielPortrait;
-    if(!isMortielPortrait)setMortielView(dialog,mortielProfileView,false);
     if(portrait.getAttribute("src") !== variant.image){
       portrait.classList.add("is-changing");
       portrait.src = variant.image;
@@ -2575,7 +2522,6 @@
       if(!cards.length)return;
       index=(next+cards.length)%cards.length;
       cards.forEach(function(card,i){card.hidden=i!==index;});
-      rosterCarousel.classList.toggle("mortiel-active",cards[index].id==="mortiel-latusha");
       if(announce)announcement.textContent=cards[index].querySelector("h3").textContent+", "+(index+1)+" of "+cards.length;
     }
     function stop(){if(timer!==null){clearInterval(timer);timer=null;}}
@@ -2622,7 +2568,6 @@
       if(!worldCards.length) return;
       worldIndex = (index + worldCards.length) % worldCards.length;
       worldCards.forEach(function(card,i){card.hidden = i !== worldIndex;});
-      worldCarousel.classList.toggle("mortiel-active",worldCards[worldIndex].id==="mortiel-latusha");
       if(announce){
         const name = worldCards[worldIndex].querySelector("h3").textContent;
         worldAnnouncement.textContent = name + ", " + (worldIndex + 1) + " of " + worldCards.length;
