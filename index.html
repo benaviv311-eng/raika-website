@@ -590,21 +590,7 @@
 }
 </style>
 
-<style id="mortiel-portrait-fit">
-/* Fit the occupied artwork, not the empty side margins of the 1672×941 canvas.
-   The safe source region x=175..1375 retains wings, weapon, and feet.
-   Stage dimensions and shared gallery controls are unchanged. */
-@supports (object-view-box: inset(0 17.7% 0 10.4%)) {
- #character-profile.gallery-standard .profile-art #profile-image[src*="mortiel-latusha-canonical.png"]{
-   object-view-box:inset(0 17.7% 0 10.4%);
-   width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
-   object-fit:contain!important;object-position:center!important;transform:none!important;
- }
- #character-profile.gallery-standard .profile-art #profile-image[src*="mortiel-latusha-canonical.png"]{
-   padding:38px 8px 38px!important;
- }
-}
-</style>
+
 <style id="raika-unified-roster-v1">
 /* Shared roster stage. Original assets and canonical family scale are preserved. */
 .family-carousel .family-slides > .character .character-media {
@@ -634,6 +620,35 @@
 @media(max-width:620px){
   .family-carousel .family-slides > .character .character-media {height:380px!important;padding:11px!important}
 }
+</style>
+<style id="raika-unified-explore-v1">
+/* Shared Explore presentation; no changes to source images or profile data. */
+#character-profile.gallery-standard {width:min(1380px,calc(100vw - 24px))!important;max-height:96dvh!important}
+#character-profile.gallery-standard .profile-layout {grid-template-columns:minmax(0,1.3fr) minmax(290px,.7fr)!important;align-items:start!important}
+#character-profile.gallery-standard .profile-visual {padding:15px 18px 24px!important}
+#character-profile.gallery-standard .profile-art {box-sizing:border-box!important;display:grid!important;place-items:center!important;width:100%!important;height:min(70dvh,760px)!important;min-height:0!important;padding:0!important;overflow:hidden!important;border:1px solid rgba(216,173,101,.26)!important;border-radius:13px!important;background:var(--raika-gallery-studio)!important}
+#character-profile.gallery-standard .profile-art #profile-image {box-sizing:border-box!important;display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;min-width:0!important;min-height:0!important;padding:48px 46px 72px!important;margin:0!important;object-fit:contain!important;object-position:center center!important;object-view-box:none!important;transform:none!important;clip-path:none!important;mask-image:none!important;-webkit-mask-image:none!important;mix-blend-mode:normal!important;filter:drop-shadow(0 13px 25px rgba(0,0,0,.22))!important}
+#character-profile.gallery-standard .profile-copy {padding:clamp(24px,3vw,42px)!important;min-width:0;overflow-wrap:anywhere}
+#character-profile.gallery-standard .profile-gallery-options[data-count] {grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:9px!important}
+#character-profile.gallery-standard .profile-gallery-option {min-width:0!important;max-width:none!important;min-height:126px!important;padding:8px 5px 10px!important;overflow-wrap:anywhere}
+#character-profile.gallery-standard .profile-gallery-option img {width:100%!important;height:91px!important;max-width:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;filter:none!important}
+#character-profile.gallery-standard.profile-full-figure {width:min(1500px,calc(100vw - 12px))!important;max-height:98dvh!important}
+#character-profile.gallery-standard.profile-full-figure .profile-layout {grid-template-columns:minmax(0,1fr)!important}
+#character-profile.gallery-standard.profile-full-figure .profile-art {height:min(calc(91dvh - 86px),1050px)!important}
+@media(max-width:880px){
+ #character-profile.gallery-standard .profile-layout {grid-template-columns:minmax(0,1fr)!important}
+ #character-profile.gallery-standard .profile-visual {padding:12px!important}
+}
+@media(max-width:620px){
+ #character-profile.gallery-standard {width:calc(100vw - 12px)!important}
+ #character-profile.gallery-standard .profile-art {height:min(65dvh,550px)!important}
+ #character-profile.gallery-standard .profile-art #profile-image {padding:40px 36px 62px!important}
+ #character-profile.gallery-standard .profile-gallery-options[data-count] {grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}
+ #character-profile.gallery-standard .profile-gallery-option {min-height:108px!important;padding:6px 4px 8px!important;font-size:10px!important}
+ #character-profile.gallery-standard .profile-gallery-option img {height:70px!important}
+ #character-profile.gallery-standard.profile-full-figure .profile-art {height:min(calc(90dvh - 78px),860px)!important}
+}
+@media(max-width:390px){#character-profile.gallery-standard .profile-gallery-options[data-count]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
