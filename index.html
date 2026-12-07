@@ -1205,7 +1205,7 @@
         <div class="character-role">Unit Commander · Mouse Forest Saga</div>
         <h3>Nazo Yokan</h3>
         <p>A survivor who rebuilds himself and establishes a new military base in Mouse Forest, Nazo commands scouts, crystal-search teams and the defensive line protecting Rabbit Village and the neighboring settlements.</p>
-        <button type="button" class="profile-trigger" data-character="nazoYokan" aria-label="Explore Nazo Yokan's four life stages">Explore life stages <span aria-hidden="true">↗</span></button>
+        <button type="button" class="profile-trigger" data-character="nazoYokan" aria-label="Explore Nazo Yokan's life stages and equipment">Explore life stages <span aria-hidden="true">↗</span></button>
       </div>
     </article>
 
@@ -1606,8 +1606,10 @@
         {label: "Display Portrait · Unit Commander", image: "world-characters/nazo-yokan/nazo-yokan-display-20261207.webp?v=6bf51c2b03", alt: "Approved front-view portrait of Nazo Yokan in olive uniform with his left sleeve rolled above the amputation"},
         {label: "Age 8 · Before Captivity", image: "world-characters/nazo-yokan/before-captivity-age-eight.png", alt: "Nazo as a cheerful, stocky eight-year-old mouse before captivity, wearing his olive forest uniform"},
         {label: "Age 8 · Captivity", image: "world-characters/nazo-yokan/captive-age-eight.png", alt: "Young Nazo in torn prison shorts, frightened and chained after capture"},
-        {label: "Lion Kingdom · Young Warrior", image: "world-characters/nazo-yokan/lion-kingdom.png", alt: "Young Nazo in the red, black and gold uniform of the Lion Kingdom"},
-        {label: "Mouse Forest · Adult", image: "world-characters/nazo-yokan/forest-scout.png", alt: "Adult Nazo wearing an olive green forest-camouflage military-samurai uniform with the hood resting behind his head"}
+        {label: "Age 15 · Lion Kingdom Uniform", image: "world-characters/nazo-yokan/nazo-age15-samurai-20261207.webp?v=05a770fb91", alt: "Fifteen-year-old Nazo with a neat samurai topknot, both arms intact, in red, black and gold Lion Kingdom uniform"},
+        {label: "Mouse Forest · Adult", image: "world-characters/nazo-yokan/forest-scout.png", alt: "Adult Nazo wearing an olive green forest-camouflage military-samurai uniform with the hood resting behind his head"},
+        {label: "Adult · Martial Arts Training", image: "world-characters/nazo-yokan/nazo-training-20261207.webp?v=c64978abbc", alt: "Adult Nazo wearing black martial arts trousers and a lightning-emblem belt, with his left arm absent"},
+        {label: "Adult · Full Combat Equipment", image: "world-characters/nazo-yokan/nazo-combat-20261207.webp?v=ba38b59bd1", alt: "Adult Nazo in olive uniform and bronze-trimmed armor, carrying his personal equipment"}
       ]
     },
     medoshi: {
@@ -2315,7 +2317,7 @@
     });
     if(!activeVariants.length && info.image)activeVariants = [{label:"Portrait",image:info.image,alt:info.alt}];
     const galleryHeading = gallery.querySelector(".profile-gallery-header span:first-child");
-    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Display Portrait & Four Life Stages" : "Explore Gallery";
+    if (galleryHeading) galleryHeading.textContent = dialog.dataset.character === "nazoYokan" ? "Nazo Yokan · Life Stages & Equipment" : "Explore Gallery";
     gallery.hidden = activeVariants.length < 2;
     galleryOptions.dataset.count = String(activeVariants.length);
     variantPrev.hidden = activeVariants.length < 2;
