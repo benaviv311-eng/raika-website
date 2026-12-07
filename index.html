@@ -590,6 +590,22 @@
 }
 </style>
 
+<style id="mortiel-portrait-fit">
+/* Fit the occupied artwork, not the empty side margins of the 1672×941 canvas.
+   The safe source region x=175..1375 retains wings, weapon, and feet.
+   Stage dimensions and shared gallery controls are unchanged. */
+@supports (object-view-box: inset(0 17.7% 0 10.4%)) {
+ #mortiel-latusha .character-media > img[src*="mortiel-latusha-canonical.png"],
+ #character-profile.gallery-standard .profile-art #profile-image[src*="mortiel-latusha-canonical.png"]{
+   object-view-box:inset(0 17.7% 0 10.4%);
+   width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
+   object-fit:contain!important;object-position:center!important;transform:none!important;
+ }
+ #character-profile.gallery-standard .profile-art #profile-image[src*="mortiel-latusha-canonical.png"]{
+   padding:38px 8px 38px!important;
+ }
+}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
