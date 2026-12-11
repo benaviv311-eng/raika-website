@@ -2232,13 +2232,14 @@
   const characterPrev = document.getElementById("profile-character-prev");
   const characterNext = document.getElementById("profile-character-next");
   // One stable identity per character; roster keys represent contextual appearances.
-  const characterIdentityAliases=Object.freeze({raiGuard:"rai",hikariGuard:"hikari",jugoRoyalGuard:"jugo",nonkiGuard:"nonki"});
+  const characterIdentityAliases=Object.freeze({raiGuard:"rai",hikariGuard:"hikari",jugoRoyalGuard:"jugo",nonkiGuard:"nonki",kongendoSairanFuture:"sairan"});
   function characterIdentityKey(key){return characterIdentityAliases[key]||key}
   function resolveIdentity(key,appearance){
     if(!appearance)return null;
     const identityKey=characterIdentityKey(key);
     const canonical=data[identityKey];
-    if(!canonical||identityKey===key)return {...appearance,identityKey};
+    // Time-specific Sairan profiles share identity, never age-specific text or galleries.
+    if(!canonical||identityKey===key||key==="kongendoSairanFuture")return {...appearance,identityKey};
     return {...appearance,identityKey,title:canonical.title||appearance.title,quote:canonical.quote||appearance.quote||"",description:[canonical.description,appearance.description].filter(Boolean).join("\n\n")};
   }
   function renderRelatedAppearances(button){
@@ -2249,7 +2250,9 @@
     const related=Array.from(document.querySelectorAll(".profile-trigger")).filter(candidate=>candidate!==button&&characterIdentityKey(candidate.dataset.character)===key);
     related.forEach(candidate=>{
       const section=candidate.closest("section")?.querySelector("h2")?.textContent.trim()||"Character Profile";
-      const link=document.createElement("button");link.type="button";link.textContent=section+" ↗";
+      const link=document.createElement("button");link.type="button";
+      const era=candidate.dataset.character==="sairan"?" · Age 91":candidate.dataset.character==="kongendoSairanFuture"?" · Future (approx. age 150)":"";
+      link.textContent=section+era+" ↗";
       link.addEventListener("click",()=>{
         setCharacterRoster(candidate);
         setFullFigureMode(false);
