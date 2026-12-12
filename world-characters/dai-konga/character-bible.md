@@ -20,7 +20,7 @@ Revision: 2026-12-12
 - [06 · Paw Anatomy](06-feet.webp)
 
 ## Continuity and next action
-The front anatomy image was explicitly approved; other views were generated and work proceeded, but require final consistency checks. Keep existing narrative identity unchanged: white lion king of the south, former student of Sairan, fearless and competitive, inherited crown and two-handed sword. Kōnga is removed from the finished Characters gallery until a new final design is approved; anatomy images live only on the Character DNA workspace page. Facial expressions paused after two draft expressions; resume later with identity checks. The current priority is assembling the approved royal court set on Kōnga, without altering his face, mane, anatomy, insignia or gear.
+The front anatomy image was explicitly approved; other views were generated and work proceeded, but require final consistency checks. Keep existing narrative identity unchanged: white lion king of the south, former student of Sairan, fearless and competitive, inherited crown and two-handed sword. Kōnga is restored to the finished Characters gallery with the user-approved Wild Regalia display portrait; anatomy images remain only on the Character DNA workspace page. Facial expressions paused after two draft expressions; resume later with identity checks. The current priority is assembling the approved royal court set on Kōnga, without altering his face, mane, anatomy, insignia or gear.
 
 ## Approved royal assets — 2026-12-12
 - [Ancient Royal Crown](royal-crown.webp)
@@ -34,4 +34,7 @@ Crown: open, three dominant fangs, worn stone-like surface with traces of ancien
 - [Front](konga-wild-court-front.webp)
 - [Back](konga-wild-court-back.webp)
 
-Approved design direction: fur mantle, burgundy weathered cloak, layered charcoal trousers and antique-gold trim. Back: single gold lion emblem, no separate claw marks. Preserve both original ceremonial robes and this alternative; no replacement or deletion. Character assembly still pending.
+Approved design direction: fur mantle, burgundy weathered cloak, layered charcoal trousers and antique-gold trim. Back: single gold lion emblem, no separate claw marks. Preserve both original ceremonial robes and this alternative; no replacement or deletion. Public display assembly approved on 2026-12-12.
+
+## Public display portrait — 2026-12-12
+[Wild Regalia portrait](konga-royal-display.webp) — user explicitly approved this image as the main display portrait. Generated with Artlist Nano Banana Pro using four references. Original dark studio background retained as supplied; image is not transparent. No anatomy references replaced, and all court equipment and alternative attire remain available.
