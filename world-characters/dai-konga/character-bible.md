@@ -29,3 +29,9 @@ The front anatomy image was explicitly approved; other views were generated and 
 - [Royal Court Attire — Back](royal-court-back.webp)
 
 Crown: open, three dominant fangs, worn stone-like surface with traces of ancient gold; no ropes, emblem or gems. Sword: straight, narrow fantasy greatsword with three integrated claw motifs on each side, dark stone-metal and aged gold. Court attire: burgundy, black and gold, separate front and back images, Three Broken Crowns crest. Preserve the exact supplied artwork, do not regenerate. The crest depiction has not been independently verified pixel-for-pixel against the original emblem. All four web assets retain alpha transparency; original PNGs are backed up in Drive. Published in Character DNA and The Armory using the same four paths. No finished character portrait published.
+
+## Alternative royal court attire — Wild Regalia
+- [Front](konga-wild-court-front.webp)
+- [Back](konga-wild-court-back.webp)
+
+Approved design direction: fur mantle, burgundy weathered cloak, layered charcoal trousers and antique-gold trim. Back: single gold lion emblem, no separate claw marks. Preserve both original ceremonial robes and this alternative; no replacement or deletion. Character assembly still pending.
