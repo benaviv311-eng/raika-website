@@ -20,4 +20,12 @@ Revision: 2026-12-12
 - [06 · Paw Anatomy](06-feet.webp)
 
 ## Continuity and next action
-The front anatomy image was explicitly approved; other views were generated and work proceeded, but require final consistency checks. Keep existing narrative identity unchanged: white lion king of the south, former student of Sairan, fearless and competitive, inherited crown and two-handed sword. Kōnga is removed from the finished Characters gallery until a new final design is approved; anatomy images live only on the Character DNA workspace page. Next: step 10.7, expression 1 — regal calm. Then combat focus, quiet threat, contempt, growl, roar, primordial rage, victory smile, pain, deep sadness. Generate individually only on explicit creation command; keep facial identity, fur, mane, eye color and scar positions fixed. After expression sheet: basic outfit, royal outfit, armor, crown, emblem and weapon, then poses. Do not infer that pending items have been created.
+The front anatomy image was explicitly approved; other views were generated and work proceeded, but require final consistency checks. Keep existing narrative identity unchanged: white lion king of the south, former student of Sairan, fearless and competitive, inherited crown and two-handed sword. Kōnga is removed from the finished Characters gallery until a new final design is approved; anatomy images live only on the Character DNA workspace page. Facial expressions paused after two draft expressions; resume later with identity checks. The current priority is assembling the approved royal court set on Kōnga, without altering his face, mane, anatomy, insignia or gear.
+
+## Approved royal assets — 2026-12-12
+- [Ancient Royal Crown](royal-crown.webp)
+- [Royal Sword — Six Claws](royal-sword.webp)
+- [Royal Court Attire — Front](royal-court-front.webp)
+- [Royal Court Attire — Back](royal-court-back.webp)
+
+Crown: open, three dominant fangs, worn stone-like surface with traces of ancient gold; no ropes, emblem or gems. Sword: straight, narrow fantasy greatsword with three integrated claw motifs on each side, dark stone-metal and aged gold. Court attire: burgundy, black and gold, separate front and back images, Three Broken Crowns crest. Preserve the exact supplied artwork, do not regenerate. The crest depiction has not been independently verified pixel-for-pixel against the original emblem. All four web assets retain alpha transparency; original PNGs are backed up in Drive. Published in Character DNA and The Armory using the same four paths. No finished character portrait published.
