@@ -667,6 +667,15 @@
 #profile-related-links button:focus-visible{outline:2px solid #f1d49b;outline-offset:3px}
 #profile-related-links button:hover{background:#d8ad65;color:#101713}
 </style>
+<style id="ito-approved-presentation">
+/* Ito: original approved files, neutral studio display; no added glow. */
+#sakura-school-students-carousel .character-media > img{filter:none!important}
+#ito .character-media{background:#edecec;align-items:center;overflow:hidden;padding:0}
+#ito .character-media img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;object-position:center;filter:none!important;mix-blend-mode:normal;mask-image:none;-webkit-mask-image:none}
+#character-profile[data-character="ito"] .profile-art{background:#e8e6e5}
+#character-profile[data-character="ito"] .profile-art #profile-image{filter:none!important;object-fit:contain!important;mix-blend-mode:normal;padding:8px}
+#character-profile[data-character="ito"] .profile-gallery-option img{filter:none!important}
+</style>
 </head><body><header id="raika-site-header" class="raika-site-header">
   <div class="wrap raika-nav-shell">
     <a class="brand raika-brand" href="#top" aria-label="RAIKA home">RAI<span>K</span>A</a>
@@ -1091,7 +1100,10 @@
     <div class="eyebrow">Sakura Village · School Life</div>
     <h2 id="sakura-school-students-heading">SAKURA VILLAGE SCHOOL STUDENTS</h2>
     <p>Meet the classmates whose friendships, responsibilities and hidden strengths shape daily life in Sakura Village.</p>
-    <div class="character-gallery sakura-students-grid">
+    <div class="family-carousel world-carousel roster-carousel" id="sakura-school-students-carousel" role="region" aria-roledescription="carousel" aria-label="Sakura Village School students">
+      <div class="family-carousel-shell">
+        <button class="family-arrow family-arrow-prev" type="button" id="sakura-school-students-prev" aria-label="Previous student" title="Previous student">‹</button>
+        <div class="character-gallery family-slides" id="sakura-school-students-slides">
       <article class="character world-character-card character--tomo" id="tomo">
         <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/tomo/tomo-school-uniform.png" alt="Tomo, an eighteen-year-old cocoa-brown rabbit student with one bent ear and a braided bracelet, wearing the canonical green Sakura Village school uniform"></div>
         <div class="character-body">
@@ -1101,7 +1113,7 @@
           <button type="button" class="profile-trigger" data-character="tomo" aria-label="Explore Tomo's canonical school and home references">Explore character <span aria-hidden="true">↗</span></button>
         </div>
       </article>
-      <article class="character world-character-card character--odoroki" id="odoroki">
+      <article class="character world-character-card character--odoroki" id="odoroki" hidden>
         <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/odoroki/odoroki-school-uniform.png" alt="Odoroki, Komugi's very tall cinnamon-brown rabbit son in the canonical Sakura Village school uniform, with amber almond-shaped eyes, a cheek birthmark and copper wheat pendant"></div>
         <div class="character-body">
           <div class="character-role">Student · Komugi's Son · Age 18 · 190 cm</div>
@@ -1110,6 +1122,19 @@
           <button type="button" class="profile-trigger" data-character="odoroki" aria-label="Explore Odoroki's canonical school and morning references">Explore character <span aria-hidden="true">↗</span></button>
         </div>
       </article>
+      <article class="character world-character-card character--ito" id="ito" hidden>
+        <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/ito/ito-school-uniform.png" width="2048" height="1143" alt="Ito, student 019, in his green Sakura Village school uniform without a bag"></div>
+        <div class="character-body">
+          <div class="character-role">Student 019 · Tailor's Son · Final Height 167 cm</div>
+          <h3>Ito (糸)</h3>
+          <p>The tailor's quiet, patient son. Ito notices details others miss and has a gift for sewing, embroidery and clothing design, yet struggles to express his own wishes.</p>
+          <button type="button" class="profile-trigger" data-character="ito" aria-label="Explore Ito's canonical school and morning references">Explore character <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+        </div>
+        <button class="family-arrow family-arrow-next" type="button" id="sakura-school-students-next" aria-label="Next student" title="Next student">›</button>
+      </div>
+      <span class="family-visually-hidden" id="sakura-school-students-announcement" aria-live="polite" aria-atomic="true"></span>
     </div>
   </div>
 </section>
@@ -2019,6 +2044,19 @@
         {label: "Morning Version", image: "world-characters/sakura-school/odoroki/odoroki-morning.png", alt: "Sleepy Odoroki in simple cream and wine-colored morning clothes, holding a folded bakery cloth"}
       ]
     },
+    ito: {
+      title: "Ito (糸)",
+      role: "Student 019 · Tailor's Son · Final Height 167 cm",
+      quote: "",
+      description: "Ito means 'thread' in Japanese. The tailor's son is quiet, modest, patient and meticulous. Gifted at sewing, embroidery and clothing design, he notices details that others miss. He struggles to express his wishes and stand up for himself. His future potential lies in becoming an artisan who specializes in combat clothing and armor.",
+      traits: "Patience · Modesty · Precision · Craftsmanship · Attention to Detail",
+      image: "world-characters/sakura-school/ito/ito-school-uniform.png",
+      alt: "Ito wearing the canonical Sakura Village boys' school uniform without a bag",
+      variants: [
+        {label: "School Uniform", image: "world-characters/sakura-school/ito/ito-school-uniform.png", alt: "Ito in the green school uniform with matching shoes and school crest, without a bag"},
+        {label: "Morning Version", image: "world-characters/sakura-school/ito/ito-morning.png", alt: "Ito in beige linen home clothes and walnut-brown shorts, barefoot"}
+      ]
+    },
     komugi: {
       title: "Komugi",
       role: "Village Baker · Sakura Village",
@@ -2680,7 +2718,7 @@
 
 
   // Shared carousel controller for single and expanding tribe rosters.
-  ["monkey-tribe","rhino-tribe","nazo-team-section","mages","eternal-shadow-uniform","honno-school"].forEach(function(id){
+  ["monkey-tribe","rhino-tribe","nazo-team-section","mages","eternal-shadow-uniform","honno-school","sakura-school-students"].forEach(function(id){
   const rosterCarousel = document.getElementById(id+"-carousel");
   if(rosterCarousel){
     const cards=Array.from(rosterCarousel.querySelectorAll(".family-slides > .character"));
