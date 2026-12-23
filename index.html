@@ -1131,6 +1131,15 @@
           <button type="button" class="profile-trigger" data-character="odoroki" aria-label="Explore Odoroki's canonical school and morning references">Explore character <span aria-hidden="true">↗</span></button>
         </div>
       </article>
+      <article class="character world-character-card character--okana-student" id="okana-student" hidden>
+        <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/okana/school-uniform-20261219.png" alt="Okana in her approved forest-green Sakura Village school uniform with her gold sakura hairpin and emerald ring"></div>
+        <div class="character-body">
+          <div class="character-role">Student · Daughter of the Village Head</div>
+          <h3>Okana</h3>
+          <p>Poised, sharp-witted and proud, Okana is the daughter of Sakura Village's head and a classmate of Raika.</p>
+          <button type="button" class="profile-trigger" data-character="okanaStudent" aria-label="Explore Okana's school, sports and morning references">Explore character <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
       <article class="character world-character-card character--ito" id="ito" hidden>
         <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/ito/ito-school-uniform.png" width="2048" height="1143" alt="Ito, student 019, in his green Sakura Village school uniform without a bag"></div>
         <div class="character-body">
@@ -2027,6 +2036,20 @@
         {label: "Can't Stay Still", image: "world-characters/fireworks-seller/fireworks-running.webp?v=20261126-golden", alt: "The energetic fireworks vendor sprints forward with his basket of colorful rockets"}
       ]
     },
+    okanaStudent: {
+      title: "Okana",
+      role: "Student · Daughter of the Village Head",
+      quote: "Some things cannot be bought.",
+      description: "This school profile brings together her approved student, sports and morning appearances.",
+      traits: "Elegance · Wit · Status · Hidden Loneliness · Resolve",
+      image: "world-characters/okana/school-uniform-20261219.png",
+      alt: "Okana in her approved Sakura Village school uniform",
+      variants: [
+        {label: "School Uniform", image: "world-characters/okana/school-uniform-20261219.png", alt: "Okana in her forest-green Sakuranbo School uniform with her gold hairpin and emerald ring"},
+        {label: "Sports Uniform", image: "world-characters/okana/sports-uniform-20261219.png", alt: "Okana in her approved Sakuranbo School sportswear"},
+        {label: "Morning Attire", image: "world-characters/okana/morning-20261219.png", alt: "Okana in her approved burgundy-and-gold morning robe"}
+      ]
+    },
     tomo: {
       title: "Tomo",
       role: "Student · Sakura Village School · Age 18",
@@ -2269,7 +2292,7 @@
   const characterPrev = document.getElementById("profile-character-prev");
   const characterNext = document.getElementById("profile-character-next");
   // One stable identity per character; roster keys represent contextual appearances.
-  const characterIdentityAliases=Object.freeze({raiGuard:"rai",hikariGuard:"hikari",jugoRoyalGuard:"jugo",nonkiGuard:"nonki",kongendoSairanFuture:"sairan"});
+  const characterIdentityAliases=Object.freeze({okanaStudent:"okana",raiGuard:"rai",hikariGuard:"hikari",jugoRoyalGuard:"jugo",nonkiGuard:"nonki",kongendoSairanFuture:"sairan"});
   function characterIdentityKey(key){return characterIdentityAliases[key]||key}
   function resolveIdentity(key,appearance){
     if(!appearance)return null;
