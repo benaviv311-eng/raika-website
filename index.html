@@ -416,6 +416,9 @@
 .kazan-profile-details[open] p{margin:12px auto 0;line-height:1.65}
 .kazan-section .kazan-carousel .character-body{padding-top:10px}
 @media(max-width:700px){.kazan-section .kazan-character-media{height:350px}.kazan-section .kazan-character-media img{height:340px;max-width:100%}.kazan-section .kazan-character-placeholder{height:302px;width:min(79%,255px)}.kazan-character-placeholder .kazan-monogram{font-size:62px}}
+#character-profile[data-character="keizoku"] img,.character--keizoku .character-media img{filter:none!important;mix-blend-mode:normal!important}
+#character-profile[data-character="miryo"] img,.character--miryo .character-media img{filter:none!important;mix-blend-mode:normal!important}
+#character-profile[data-character="shori"] img,.character--shori .character-media img{filter:none!important;mix-blend-mode:normal!important}
 </style><link rel="stylesheet" href="character-gallery-standard.css?v=20261202-mortiel-wide"><style>
 #kongendo-slides > .world-character-card{width:100%;max-width:100%;min-width:0}
 #kongendo-slides .character-media{box-sizing:border-box;display:grid;place-items:center;height:470px;min-height:0;width:100%;padding:16px;overflow:hidden;border:1px solid rgba(216,173,101,.26);border-radius:14px;background:transparent;isolation:isolate}
@@ -1035,6 +1038,15 @@
         <button type="button" class="profile-trigger" data-character="tsutomu" aria-label="Explore Tsutomu's official portrait">Explore character <span aria-hidden="true">↗</span></button>
       </div>
     </article>
+    <article class="character world-character-card character--keizoku" id="keizoku" hidden>
+      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/keizoku/keizoku.svg" alt="Keizoku in official portrait"></div>
+      <div class="character-body">
+        <div class="character-role">Village Commissioner · Shōri’s Father</div>
+        <h3>Keizoku (継続)</h3>
+        <p>A former athlete and the village commissioner. Tall and imposing, Keizoku embodies persistence, discipline and a dignified sense of public responsibility.</p>
+        <button type="button" class="profile-trigger" data-character="keizoku" aria-label="Explore Keizoku (継続)'s character profile">Explore character <span aria-hidden="true">↗</span></button>
+      </div>
+    </article>
     <article class="character world-character-card character--yasumu" id="yasumu" hidden>
       <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/yasumu/yasumu-official.svg" alt="Yasumu, a cheerful cinnamon-furred rabbit waiter in a cream shirt, olive vest and apron"></div>
       <div class="character-body">
@@ -1214,6 +1226,24 @@
         <h3>Shinrai (信頼)</h3>
         <p>The quiet, dependable son of Tanzō. Whenever something breaks or someone needs help, Shinrai is the one his friends turn to.</p>
         <button type="button" class="profile-trigger" data-character="shinrai" aria-label="Explore Shinrai's character profile">Explore character <span aria-hidden="true">↗</span></button>
+      </div>
+    </article>
+    <article class="character world-character-card character--miryo" id="miryo" hidden>
+      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/miryo/miryo-school.svg" alt="Miryō in school uniform"></div>
+      <div class="character-body">
+        <div class="character-role">Student 011 · Tokizō Okina’s Grandson</div>
+        <h3>Miryō (魅了)</h3>
+        <p>The charismatic grandson of village storyteller Tokizō Okina. Broad and friendly, he wears a red-gold pendant inherited from his grandfather and has a magnetic presence.</p>
+        <button type="button" class="profile-trigger" data-character="miryo" aria-label="Explore Miryō (魅了)'s character profile">Explore character <span aria-hidden="true">↗</span></button>
+      </div>
+    </article>
+    <article class="character world-character-card character--shori" id="shori" hidden>
+      <div class="character-media"><img loading="lazy" decoding="async" src="world-characters/sakura-school/shori/shori-school.svg" alt="Shōri in school uniform"></div>
+      <div class="character-body">
+        <div class="character-role">Student 012 · Keizoku’s Son</div>
+        <h3>Shōri (勝利)</h3>
+        <p>A talented young athlete who specializes in running and jumping. Tall and athletic, with white-gold fur, a neat spiky blond haircut and blue-gray eyes.</p>
+        <button type="button" class="profile-trigger" data-character="shori" aria-label="Explore Shōri (勝利)'s character profile">Explore character <span aria-hidden="true">↗</span></button>
       </div>
     </article>
       <article class="character world-character-card character--ito" id="ito" hidden>
@@ -1766,6 +1796,22 @@
         }
       ]
     },
+    keizoku: {
+      "title": "Keizoku (継続)",
+      "role": "Village Commissioner · Shōri’s Father",
+      "quote": "",
+      "description": "A former athlete and the village commissioner. Tall and imposing, Keizoku embodies persistence, discipline and a dignified sense of public responsibility.",
+      "traits": "Persistence · Discipline · Authority · Athletics",
+      "image": "world-characters/keizoku/keizoku.svg",
+      "alt": "Keizoku in official portrait",
+      "variants": [
+        {
+          "label": "Official Portrait",
+          "image": "world-characters/keizoku/keizoku.svg",
+          "alt": "Keizoku — Official Portrait"
+        }
+      ]
+    },
     yasumu: {
       "title": "Yasumu (休)",
       "role": "Tavern Waiter & Entertainer · Sakura Village · Okashimi's Father",
@@ -2307,6 +2353,48 @@
           "label": "Morning Version",
           "image": "world-characters/sakura-school/shinrai/shinrai-morning.svg",
           "alt": "Shinrai in his workshop apron and heavy blacksmith work boots"
+        }
+      ]
+    },
+    miryo: {
+      "title": "Miryō (魅了)",
+      "role": "Student 011 · Tokizō Okina’s Grandson",
+      "quote": "",
+      "description": "The charismatic grandson of village storyteller Tokizō Okina. Broad and friendly, he wears a red-gold pendant inherited from his grandfather and has a magnetic presence.",
+      "traits": "Charisma · Storytelling · Warmth",
+      "image": "world-characters/sakura-school/miryo/miryo-school.svg",
+      "alt": "Miryō in school uniform",
+      "variants": [
+        {
+          "label": "School Uniform",
+          "image": "world-characters/sakura-school/miryo/miryo-school.svg",
+          "alt": "Miryō — School Uniform"
+        },
+        {
+          "label": "Morning Version",
+          "image": "world-characters/sakura-school/miryo/miryo-morning.svg",
+          "alt": "Miryō — Morning Version"
+        }
+      ]
+    },
+    shori: {
+      "title": "Shōri (勝利)",
+      "role": "Student 012 · Keizoku’s Son",
+      "quote": "",
+      "description": "A talented young athlete who specializes in running and jumping. Tall and athletic, with white-gold fur, a neat spiky blond haircut and blue-gray eyes.",
+      "traits": "Athletics · Determination · Speed",
+      "image": "world-characters/sakura-school/shori/shori-school.svg",
+      "alt": "Shōri in school uniform",
+      "variants": [
+        {
+          "label": "School Uniform",
+          "image": "world-characters/sakura-school/shori/shori-school.svg",
+          "alt": "Shōri — School Uniform"
+        },
+        {
+          "label": "Sports / Morning Version",
+          "image": "world-characters/sakura-school/shori/shori-morning.svg",
+          "alt": "Shōri — Sports / Morning Version"
         }
       ]
     },
